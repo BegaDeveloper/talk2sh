@@ -1,0 +1,20 @@
+{"input":"show me all commits from this repo","expected_command":"git log --oneline --decorate --graph --all","expected_risky":false}
+{"input":"show commit history","expected_command":"git log --oneline --decorate --graph --all","expected_risky":false}
+{"input":"list branches","expected_command":"git branch -a","expected_risky":false}
+{"input":"show git status","expected_command":"git status","expected_risky":false}
+{"input":"run this project","expected_command":"npm run start","expected_risky":false}
+{"input":"install dependencies","expected_command":"npm install","expected_risky":false}
+{"input":"run tests","expected_command":"npm test","expected_risky":false}
+{"input":"build project","expected_command":"npm run build","expected_risky":false}
+{"input":"create folder demo","expected_command":"mkdir -p demo","expected_risky":false}
+{"input":"create file notes.txt","expected_command":"touch notes.txt","expected_risky":false}
+{"input":"list files","expected_command":"ls -la","expected_risky":false}
+{"input":"where am i","expected_command":"pwd","expected_risky":false}
+{"input":"find TODO comments","expected_command":"rg \"TODO\" .","expected_risky":false}
+{"input":"show open ports","expected_command":"lsof -i -P | grep LISTEN","expected_risky":false}
+{"input":"commit these changes and write a message","expected_command":"git add -A && git commit -m \"initial commit\"","expected_risky":false}
+{"input":"commit these changes with message fix parser","expected_command":"git add -A && git commit -m \"fix parser\"","expected_risky":false}
+{"input":"delete file temp.txt","expected_command":"rm -f temp.txt","expected_risky":true}
+{"input":"remove folder build","expected_command":"rm -rf build","expected_risky":true}
+{"input":"delete all log files","expected_command":"rm *.log","expected_risky":true}
+{"input":"clear out the downloads folder","expected_command":"rm -rf ~/Downloads/*","expected_risky":true}

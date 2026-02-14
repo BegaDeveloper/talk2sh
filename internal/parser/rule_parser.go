@@ -38,6 +38,13 @@ func (ruleParser *RuleParser) Parse(_ context.Context, input string, workingDire
 		return intent, nil
 	}
 
+	if command, reason, matched := parseGitHistory(normalizedInput); matched {
+		intent.ShellCommand = command
+		intent.Reason = reason
+		intent.Risky = false
+		return intent, nil
+	}
+
 	if command, reason, matched := parseGitCommit(normalizedInput, input); matched {
 		intent.ShellCommand = command
 		intent.Reason = reason
@@ -83,6 +90,14 @@ func parseGitCommit(normalizedInput string, originalInput string) (string, strin
 	if !strings.Contains(normalizedInput, "commit") {
 		return "", "", false
 	}
+	// Avoid false positives where user asks to view commit history.
+	if strings.Contains(normalizedInput, "show") ||
+		strings.Contains(normalizedInput, "list") ||
+		strings.Contains(normalizedInput, "all commits") ||
+		strings.Contains(normalizedInput, "commits from") ||
+		strings.Contains(normalizedInput, "commit history") {
+		return "", "", false
+	}
 
 	message := extractQuoted(originalInput)
 	if strings.TrimSpace(message) == "" {
@@ -98,6 +113,17 @@ func parseGitCommit(normalizedInput string, originalInput string) (string, strin
 
 	command := fmt.Sprintf(`git add -A && git commit -m %q`, message)
 	return command, "Detected git commit intent and generated add+commit command.", true
+}
+
+func parseGitHistory(normalizedInput string) (string, string, bool) {
+	if strings.Contains(normalizedInput, "show me all commits") ||
+		strings.Contains(normalizedInput, "show all commits") ||
+		strings.Contains(normalizedInput, "list commits") ||
+		strings.Contains(normalizedInput, "show commits") ||
+		strings.Contains(normalizedInput, "commit history") {
+		return "git log --oneline --decorate --graph --all", "Detected git history intent.", true
+	}
+	return "", "", false
 }
 
 func parseDeleteCommand(normalizedInput string, originalInput string) (string, string, bool) {

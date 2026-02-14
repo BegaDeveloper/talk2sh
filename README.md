@@ -21,7 +21,7 @@ Examples:
 - Rule-based parser for deterministic commands + Ollama fallback parser
 - Risk-aware execution (`rm`, `rmdir`, `dd`, etc.) with interactive confirmation
 - Local execution in user shell (`/bin/zsh`)
-- 500-line JSONL training dataset for examples and prompt grounding
+- JSONL training dataset for examples and prompt grounding
 - Release-ready packaging for GitHub Releases via GoReleaser
 
 ## Install
@@ -89,7 +89,22 @@ talk2sh
 
 ### 3) Train/customize model from dataset
 
-This project includes `data/training/intent_training_data.jsonl` (500 JSONL examples).
+This project includes `data/training/intent_training_data.jsonl`.
+
+Regenerate a stronger training dataset:
+
+```bash
+python3 scripts/generate_training_data.py
+```
+
+Generate additional dataset rows with ChatGPT/Gemini:
+
+- Prompt template: `docs/llm_training_prompt.md`
+- Convert generated JSON array to JSONL:
+
+```bash
+jq -c '.[]' training.json > data/training/intent_training_data.jsonl
+```
 
 Generate a Modelfile and create a custom Ollama model:
 
@@ -102,6 +117,32 @@ Use your custom model:
 
 ```bash
 TALK2SH_OLLAMA_MODEL=talk2sh-nl talk2sh
+```
+
+### 4) Validate training data quality
+
+```bash
+python3 scripts/validate_training_data.py --input data/training/intent_training_data.jsonl
+```
+
+Strict mode (fails on warnings too):
+
+```bash
+python3 scripts/validate_training_data.py --input data/training/intent_training_data.jsonl --strict
+```
+
+### 5) Evaluate Ollama accuracy automatically
+
+Starter eval set is included in `data/eval/ollama_eval_cases.jsonl`.
+
+```bash
+python3 scripts/evaluate_model.py --model talk2sh-nl --eval-file data/eval/ollama_eval_cases.jsonl
+```
+
+Fail CI if overall match is below 80%:
+
+```bash
+python3 scripts/evaluate_model.py --model talk2sh-nl --eval-file data/eval/ollama_eval_cases.jsonl --fail-under-overall 0.80
 ```
 
 ## Configuration
@@ -137,6 +178,8 @@ Use `--yes` only when you intentionally want non-interactive execution.
 make fmt
 make test
 make build
+make validate-training
+make evaluate-model
 ```
 
 Create a local snapshot release:
@@ -165,7 +208,8 @@ internal/parser/           # Rule parser, Ollama parser, training store
 internal/execution/        # Shell command executor
 internal/safety/           # Risk detection
 internal/project/          # Project run-command detection
-data/training/             # 500-line JSONL examples
+data/training/             # training examples (JSONL)
+data/eval/                 # model evaluation datasets
 scripts/                   # install and model-training scripts
 ```
 

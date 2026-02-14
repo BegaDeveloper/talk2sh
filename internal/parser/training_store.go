@@ -2,7 +2,10 @@ package parser
 
 import (
 	"bufio"
+	"bytes"
+	"encoding/json"
 	"fmt"
+	"io"
 	"os"
 	"sort"
 	"strings"
@@ -21,8 +24,33 @@ func NewTrainingStore(filePath string) (*TrainingStore, error) {
 	}
 	defer file.Close()
 
+	content, err := io.ReadAll(file)
+	if err != nil {
+		return nil, fmt.Errorf("read training file: %w", err)
+	}
+	content = bytes.TrimSpace(content)
+	if len(content) == 0 {
+		return &TrainingStore{examples: nil}, nil
+	}
+
+	var examples []domain.TrainingExample
+	if content[0] == '[' {
+		if err := json.Unmarshal(content, &examples); err != nil {
+			return nil, fmt.Errorf("decode JSON training file: %w", err)
+		}
+	} else {
+		examples, err = decodeJSONLExamples(content)
+		if err != nil {
+			return nil, err
+		}
+	}
+
+	return &TrainingStore{examples: examples}, nil
+}
+
+func decodeJSONLExamples(content []byte) ([]domain.TrainingExample, error) {
 	examples := make([]domain.TrainingExample, 0, 512)
-	scanner := bufio.NewScanner(file)
+	scanner := bufio.NewScanner(bytes.NewReader(content))
 	lineNumber := 0
 	for scanner.Scan() {
 		lineNumber++
@@ -39,8 +67,7 @@ func NewTrainingStore(filePath string) (*TrainingStore, error) {
 	if err := scanner.Err(); err != nil {
 		return nil, fmt.Errorf("scan training file: %w", err)
 	}
-
-	return &TrainingStore{examples: examples}, nil
+	return examples, nil
 }
 
 func (store *TrainingStore) Count() int {

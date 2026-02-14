@@ -1,0 +1,5879 @@
+[
+    {
+      "input": "show me all commits from this repo",
+      "command": "git log --oneline --decorate --graph --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commit history",
+      "command": "git log --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "git history please",
+      "command": "git log --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all commits",
+      "command": "git log --oneline --decorate",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "display commit graph",
+      "command": "git log --oneline --graph",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "what branch am i on",
+      "command": "git branch --show-current",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show current branch",
+      "command": "git branch --show-current",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list branches",
+      "command": "git branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all branches local and remote",
+      "command": "git branch -a",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "check repo status",
+      "command": "git status",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "git status quick",
+      "command": "git status -sb",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show last commit",
+      "command": "git log -1",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who made last commit",
+      "command": "git log -1 --pretty=format:%an",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commits by author john",
+      "command": "git log --author='john' --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find commit with message fix",
+      "command": "git log --grep='fix' --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show diff of last commit",
+      "command": "git show",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show tags",
+      "command": "git tag",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show remote info",
+      "command": "git remote -v",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "how many commits are there",
+      "command": "git rev-list --count HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commits from past week",
+      "command": "git log --since='1weekago' --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "stage all changes",
+      "command": "git add .",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "add all files",
+      "command": "git add .",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "commit these changes and write a message",
+      "command": "git commit -m 'updatechanges'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "commit with message quick fix",
+      "command": "git commit -am 'quickfix'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push changes",
+      "command": "git push",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "pull latest",
+      "command": "git pull",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "create new branch feature-login",
+      "command": "git checkout -b feature-login",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "switch to develop branch",
+      "command": "git checkout develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "merge develop into current",
+      "command": "git merge develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "delete local branch old-feature",
+      "command": "git branch -d old-feature",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "rename branch to main",
+      "command": "git branch -M main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "stash my changes",
+      "command": "git stash",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "apply last stash",
+      "command": "git stash pop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "reset last commit softly",
+      "command": "git reset --soft HEAD~1",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "amend last commit",
+      "command": "git commit --amend",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push to origin main",
+      "command": "git push origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "pull from origin develop",
+      "command": "git pull origin develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "add specific file index.js",
+      "command": "git add index.js",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "rebase on main",
+      "command": "git rebase main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "fetch all remotes",
+      "command": "git fetch --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "show current directory",
+      "command": "pwd",
+      "risky": false,
+      "tags": [
+        "fs",
+        "safe"
+      ]
+    },
+    {
+      "input": "list files here",
+      "command": "ls",
+      "risky": false,
+      "tags": [
+        "fs",
+        "safe"
+      ]
+    },
+    {
+      "input": "list all files including hidden",
+      "command": "ls -a",
+      "risky": false,
+      "tags": [
+        "fs",
+        "safe"
+      ]
+    },
+    {
+      "input": "make new folder src",
+      "command": "mkdir src",
+      "risky": false,
+      "tags": [
+        "fs",
+        "safe"
+      ]
+    },
+    {
+      "input": "create file app.js",
+      "command": "touch app.js",
+      "risky": false,
+      "tags": [
+        "fs",
+        "safe"
+      ]
+    },
+    {
+      "input": "find all js files",
+      "command": "find . -name '*.js'",
+      "risky": false,
+      "tags": [
+        "fs",
+        "safe"
+      ]
+    },
+    {
+      "input": "go to parent directory",
+      "command": "cd ..",
+      "risky": false,
+      "tags": [
+        "fs",
+        "safe"
+      ]
+    },
+    {
+      "input": "create nested folder api/v1",
+      "command": "mkdir -p api/v1",
+      "risky": false,
+      "tags": [
+        "fs",
+        "safe"
+      ]
+    },
+    {
+      "input": "list files long format",
+      "command": "ls -l",
+      "risky": false,
+      "tags": [
+        "fs",
+        "safe"
+      ]
+    },
+    {
+      "input": "show disk usage",
+      "command": "du -sh .",
+      "risky": false,
+      "tags": [
+        "fs",
+        "safe"
+      ]
+    },
+    {
+      "input": "remove file temp.txt",
+      "command": "rm temp.txt",
+      "risky": true,
+      "tags": [
+        "fs",
+        "risky"
+      ]
+    },
+    {
+      "input": "delete file old.log",
+      "command": "rm old.log",
+      "risky": true,
+      "tags": [
+        "fs",
+        "risky"
+      ]
+    },
+    {
+      "input": "remove folder build",
+      "command": "rm -rf build",
+      "risky": true,
+      "tags": [
+        "fs",
+        "risky"
+      ]
+    },
+    {
+      "input": "delete node_modules folder",
+      "command": "rm -rf node_modules",
+      "risky": true,
+      "tags": [
+        "fs",
+        "risky"
+      ]
+    },
+    {
+      "input": "force delete dist",
+      "command": "rm -rf dist",
+      "risky": true,
+      "tags": [
+        "fs",
+        "risky"
+      ]
+    },
+    {
+      "input": "delete all log files",
+      "command": "rm *.log",
+      "risky": true,
+      "tags": [
+        "fs",
+        "risky"
+      ]
+    },
+    {
+      "input": "remove cache directory",
+      "command": "rm -rf .cache",
+      "risky": true,
+      "tags": [
+        "fs",
+        "risky"
+      ]
+    },
+    {
+      "input": "delete tmp folder",
+      "command": "rm -rf tmp",
+      "risky": true,
+      "tags": [
+        "fs",
+        "risky"
+      ]
+    },
+    {
+      "input": "remove everything in uploads",
+      "command": "rm -rf uploads/*",
+      "risky": true,
+      "tags": [
+        "fs",
+        "risky"
+      ]
+    },
+    {
+      "input": "delete config.json",
+      "command": "rm config.json",
+      "risky": true,
+      "tags": [
+        "fs",
+        "risky"
+      ]
+    },
+    {
+      "input": "run this project",
+      "command": "npm run start",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "start the app",
+      "command": "npm run start",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install deps",
+      "command": "npm install",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "run tests",
+      "command": "npm test",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "build project",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "format code",
+      "command": "npm run format",
+      "risky": false,
+      "tags": [
+        "dev",
+        "format"
+      ]
+    },
+    {
+      "input": "lint project",
+      "command": "npm run lint",
+      "risky": false,
+      "tags": [
+        "dev",
+        "lint"
+      ]
+    },
+    {
+      "input": "dev mode please",
+      "command": "npm run dev",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install express",
+      "command": "npm install express",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "update packages",
+      "command": "npm update",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "show me all commits from this repo",
+      "command": "git log --oneline --decorate --graph --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "wat branches do we have",
+      "command": "git branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "branch"
+      ]
+    },
+    {
+      "input": "check status of my git repo",
+      "command": "git status",
+      "risky": false,
+      "tags": [
+        "git",
+        "status"
+      ]
+    },
+    {
+      "input": "list the last 5 commits",
+      "command": "git log -n 5",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who wrote the code in main.js?",
+      "command": "git blame main.js",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all files in current folder",
+      "command": "ls -la",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "where am i right now?",
+      "command": "pwd",
+      "risky": false,
+      "tags": [
+        "files",
+        "navigation"
+      ]
+    },
+    {
+      "input": "create a folder named assets",
+      "command": "mkdir assets",
+      "risky": false,
+      "tags": [
+        "files",
+        "create"
+      ]
+    },
+    {
+      "input": "make an empty file called notes.txt",
+      "command": "touch notes.txt",
+      "risky": false,
+      "tags": [
+        "files",
+        "create"
+      ]
+    },
+    {
+      "input": "find all python files here",
+      "command": "find . -name '*.py'",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "delete that old log file",
+      "command": "rm old.log",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove the temp directory and everything in it",
+      "command": "rm -rf temp",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "wipe the whole build folder",
+      "command": "rm -rf build",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "get rid of the data.csv file",
+      "command": "rm data.csv",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "trash this document.pdf",
+      "command": "rm document.pdf",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "run this project",
+      "command": "npm run start",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install all dependencies please",
+      "command": "npm install",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "start the test suite",
+      "command": "npm test",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "format the code for me",
+      "command": "npm run format",
+      "risky": false,
+      "tags": [
+        "dev",
+        "format"
+      ]
+    },
+    {
+      "input": "build the production assets",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "stage all changes",
+      "command": "git add .",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "commit these changes and write a message",
+      "command": "git commit -m 'update'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push to origin main",
+      "command": "git push origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "switch to a new branch called feat-ui",
+      "command": "git checkout -b feat-ui",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "pull latest code from the server",
+      "command": "git pull",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "show me history for just this file",
+      "command": "git log -- README.md",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list remote urls",
+      "command": "git remote -v",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "wat did i change since last commit?",
+      "command": "git diff",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "see tags in this repo",
+      "command": "git tag",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show log as a graph",
+      "command": "git log --graph --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "move into the docs folder",
+      "command": "cd docs",
+      "risky": false,
+      "tags": [
+        "files",
+        "navigation"
+      ]
+    },
+    {
+      "input": "go back one folder",
+      "command": "cd ..",
+      "risky": false,
+      "tags": [
+        "files",
+        "navigation"
+      ]
+    },
+    {
+      "input": "copy config.json to config.backup.json",
+      "command": "cp config.json config.backup.json",
+      "risky": false,
+      "tags": [
+        "files",
+        "copy"
+      ]
+    },
+    {
+      "input": "rename script.sh to run.sh",
+      "command": "mv script.sh run.sh",
+      "risky": false,
+      "tags": [
+        "files",
+        "move"
+      ]
+    },
+    {
+      "input": "show content of file.txt",
+      "command": "cat file.txt",
+      "risky": false,
+      "tags": [
+        "files",
+        "read"
+      ]
+    },
+    {
+      "input": "nuke the current directory",
+      "command": "rm -rf ./*",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "force delete the node_modules folder",
+      "command": "rm -rf node_modules",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete secret.key",
+      "command": "rm secret.key",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove all logs in this folder",
+      "command": "rm *.log",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete the images directory",
+      "command": "rm -r images",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "add a new remote called upstream",
+      "command": "git remote add upstream",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "discard all my local changes",
+      "command": "git checkout .",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "merge develop into main",
+      "command": "git merge develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "stash my work for later",
+      "command": "git stash",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "pop the last stash",
+      "command": "git stash pop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "lint the whole project",
+      "command": "npm run lint",
+      "risky": false,
+      "tags": [
+        "dev",
+        "lint"
+      ]
+    },
+    {
+      "input": "run the app in dev mode",
+      "command": "npm run dev",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install typescript",
+      "command": "npm install typescript",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "check for outdated packages",
+      "command": "npm outdated",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "compile the code",
+      "command": "npm run compile",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "show me my staged changes",
+      "command": "git diff --cached",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "git log for the last month",
+      "command": "git log --since='1 month ago'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all branches including remote ones",
+      "command": "git branch -a",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commit history of author bob",
+      "command": "git log --author='bob'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find commits with the word fix",
+      "command": "git log --grep='fix'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "search for a string in all files",
+      "command": "grep -r 'pattern' .",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "how big is this folder?",
+      "command": "du -sh .",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "print the first 10 lines of file",
+      "command": "head -n 10 file.txt",
+      "risky": false,
+      "tags": [
+        "files",
+        "read"
+      ]
+    },
+    {
+      "input": "print the last 20 lines of logs",
+      "command": "tail -n 20 error.log",
+      "risky": false,
+      "tags": [
+        "files",
+        "read"
+      ]
+    },
+    {
+      "input": "count lines in source files",
+      "command": "wc -l src/*",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "kill the database folder",
+      "command": "rm -rf db_data",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove old icons",
+      "command": "rm icons/*.png",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "clear out the downloads folder",
+      "command": "rm -rf ~/Downloads/*",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete my ssh keys",
+      "command": "rm -rf ~/.ssh",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove the lock file",
+      "command": "rm package-lock.json",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "cherry pick that commit",
+      "command": "git cherry-pick abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "rename the current branch",
+      "command": "git branch -m new-name",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "reset branch to origin",
+      "command": "git reset --hard origin/main",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "undo last commit but keep changes",
+      "command": "git reset --soft HEAD~1",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "fetch all updates",
+      "command": "git fetch --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "clean up node artifacts",
+      "command": "npm run clean",
+      "risky": false,
+      "tags": [
+        "dev",
+        "clean"
+      ]
+    },
+    {
+      "input": "start a local server on port 8080",
+      "command": "npx http-server -p 8080",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "audit packages for security",
+      "command": "npm audit",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "run coverage reports",
+      "command": "npm run coverage",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "update npm to latest",
+      "command": "npm install -g npm@latest",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "show commit history as a list",
+      "command": "git log --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list tags alphabetically",
+      "command": "git tag -l",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show me the diff for index.html",
+      "command": "git diff index.html",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who modified this line?",
+      "command": "git blame -L 10,10 file.txt",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "get summary of commits by user",
+      "command": "git shortlog -sn",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list files with permissions",
+      "command": "ls -l",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "sort files by size",
+      "command": "ls -S",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "create nested directories a/b/c",
+      "command": "mkdir -p a/b/c",
+      "risky": false,
+      "tags": [
+        "files",
+        "create"
+      ]
+    },
+    {
+      "input": "append hello to file",
+      "command": "echo 'hello' >> file.txt",
+      "risky": false,
+      "tags": [
+        "files",
+        "write"
+      ]
+    },
+    {
+      "input": "search for todos in the project",
+      "command": "grep -rn 'TODO' .",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "delete all backup files",
+      "command": "rm *.bak",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove the git folder",
+      "command": "rm -rf .git",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "clear the cache directory",
+      "command": "rm -rf ./cache/*",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete this entire project",
+      "command": "rm -rf .",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove old zip files",
+      "command": "rm *.zip",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "revert the last commit",
+      "command": "git revert HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "amend the last commit with current changes",
+      "command": "git commit --amend",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "force push to origin",
+      "command": "git push -f origin main",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "switch back to main branch",
+      "command": "git checkout main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "delete a local branch called fix-bug",
+      "command": "git branch -d fix-bug",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "show environment variables",
+      "command": "printenv",
+      "risky": false,
+      "tags": [
+        "dev",
+        "env"
+      ]
+    },
+    {
+      "input": "check node version",
+      "command": "node -v",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "run docker containers",
+      "command": "docker-compose up",
+      "risky": false,
+      "tags": [
+        "dev",
+        "docker"
+      ]
+    },
+    {
+      "input": "stop all docker containers",
+      "command": "docker stop $(docker ps -q)",
+      "risky": false,
+      "tags": [
+        "dev",
+        "docker"
+      ]
+    },
+    {
+      "input": "view logs for docker",
+      "command": "docker logs my-container",
+      "risky": false,
+      "tags": [
+        "dev",
+        "docker"
+      ]
+    },
+    {
+      "input": "last 10 git tags",
+      "command": "git tag | tail -n 10",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commit by hash",
+      "command": "git show abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find who deleted line 5 in index.js",
+      "command": "git log -S 'deleted text'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show me files changed in last commit",
+      "command": "git show --name-only",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "compare main and dev branches",
+      "command": "git diff main..dev",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show hidden files too",
+      "command": "ls -a",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "count files in this folder",
+      "command": "ls | wc -l",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "show file path",
+      "command": "realpath file.txt",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "make script executable",
+      "command": "chmod +x script.sh",
+      "risky": false,
+      "tags": [
+        "files",
+        "perm"
+      ]
+    },
+    {
+      "input": "change owner of file to me",
+      "command": "chown $USER file.txt",
+      "risky": false,
+      "tags": [
+        "files",
+        "perm"
+      ]
+    },
+    {
+      "input": "delete the entire repo data",
+      "command": "rm -rf .",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the system logs",
+      "command": "rm /var/log/*.log",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove personal settings",
+      "command": "rm -rf ~/.config",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "trash all test files",
+      "command": "rm tests/*.test.js",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete my resume.docx",
+      "command": "rm resume.docx",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "fetch from origin and rebase",
+      "command": "git pull --rebase",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "set user name for git",
+      "command": "git config user.name 'Name'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "set user email for git",
+      "command": "git config user.email 'email@ex.com'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "initialize a new repo",
+      "command": "git init",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "clone a repository",
+      "command": "git clone [https://url.com](https://url.com)",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "check if port 3000 is open",
+      "command": "lsof -i :3000",
+      "risky": false,
+      "tags": [
+        "dev",
+        "network"
+      ]
+    },
+    {
+      "input": "kill process on port 3000",
+      "command": "kill -9 $(lsof -t -i:3000)",
+      "risky": true,
+      "tags": [
+        "dev",
+        "system"
+      ]
+    },
+    {
+      "input": "show disk usage for all partitions",
+      "command": "df -h",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "view system processes",
+      "command": "top",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "restart the server",
+      "command": "sudo reboot",
+      "risky": true,
+      "tags": [
+        "system",
+        "control"
+      ]
+    },
+    {
+      "input": "who's the owner of this branch?",
+      "command": "git for-each-ref --format='%(authorname)' refs/heads/",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show log since yesterday",
+      "command": "git log --since='yesterday'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list untracked files",
+      "command": "git ls-files --others --exclude-standard",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "check what's in the stash",
+      "command": "git stash list",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show diff between last two commits",
+      "command": "git diff HEAD~1 HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show files in parent directory",
+      "command": "ls ..",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "copy directory a to b",
+      "command": "cp -r a b",
+      "risky": false,
+      "tags": [
+        "files",
+        "copy"
+      ]
+    },
+    {
+      "input": "create an alias in zsh",
+      "command": "alias g='git'",
+      "risky": false,
+      "tags": [
+        "dev",
+        "config"
+      ]
+    },
+    {
+      "input": "search history for a command",
+      "command": "history | grep 'cmd'",
+      "risky": false,
+      "tags": [
+        "system",
+        "history"
+      ]
+    },
+    {
+      "input": "show current user",
+      "command": "whoami",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "clear the screen",
+      "command": "clear",
+      "risky": false,
+      "tags": [
+        "system",
+        "ui"
+      ]
+    },
+    {
+      "input": "remove all javascript files",
+      "command": "rm *.js",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete the downloads folder",
+      "command": "rm -rf ~/Downloads",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "wipe the whole drive",
+      "command": "sudo rm -rf / --no-preserve-root",
+      "risky": true,
+      "tags": [
+        "system",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete secret_data directory",
+      "command": "rm -rf secret_data",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove the broken symlink",
+      "command": "rm link_name",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "push local tags to remote",
+      "command": "git push --tags",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "abort the merge",
+      "command": "git merge --abort",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "squash last 3 commits",
+      "command": "git rebase -i HEAD~3",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "force delete a remote branch",
+      "command": "git push origin --delete branch-name",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "rebase current onto main",
+      "command": "git rebase main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run linting with fix option",
+      "command": "npm run lint -- --fix",
+      "risky": false,
+      "tags": [
+        "dev",
+        "lint"
+      ]
+    },
+    {
+      "input": "check for vulnerabilities in deps",
+      "command": "npm audit fix",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "run a specific test file",
+      "command": "npm test path/to/test.js",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "set up githooks",
+      "command": "npx husky install",
+      "risky": false,
+      "tags": [
+        "dev",
+        "git"
+      ]
+    },
+    {
+      "input": "run python script",
+      "command": "python3 script.py",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "how many commits total?",
+      "command": "git rev-list --count HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commit for specific line change",
+      "command": "git log -L 50,60:main.c",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show remote branches",
+      "command": "git branch -r",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "see my git config",
+      "command": "git config --list",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find commits with specific text",
+      "command": "git log -G'search-string'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show permissions of current folder",
+      "command": "ls -ld .",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "create a file called .env",
+      "command": "touch .env",
+      "risky": false,
+      "tags": [
+        "files",
+        "create"
+      ]
+    },
+    {
+      "input": "move file into subfolder",
+      "command": "mv file.txt sub/",
+      "risky": false,
+      "tags": [
+        "files",
+        "move"
+      ]
+    },
+    {
+      "input": "find all large files over 100mb",
+      "command": "find . -size +100M",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "list files in tree view",
+      "command": "tree",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "kill all node processes",
+      "command": "killall node",
+      "risky": true,
+      "tags": [
+        "system",
+        "control"
+      ]
+    },
+    {
+      "input": "shutdown the computer now",
+      "command": "sudo shutdown -h now",
+      "risky": true,
+      "tags": [
+        "system",
+        "control"
+      ]
+    },
+    {
+      "input": "remove the env folder",
+      "command": "rm -rf .env_folder",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete all .o files",
+      "command": "rm *.o",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete the pictures folder",
+      "command": "rm -rf ~/Pictures",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "unstage one specific file",
+      "command": "git reset HEAD file.txt",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "remove a file from git but keep it locally",
+      "command": "git rm --cached file.txt",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "force pull from master",
+      "command": "git fetch origin && git reset --hard origin/master",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "create a lightweight tag",
+      "command": "git tag v1.0",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "clean untracked files from git",
+      "command": "git clean -fd",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run server with hot reload",
+      "command": "npm run watch",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install specific version of react",
+      "command": "npm install react@17",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "generate docs for project",
+      "command": "npm run docs",
+      "risky": false,
+      "tags": [
+        "dev",
+        "docs"
+      ]
+    },
+    {
+      "input": "check node version installed",
+      "command": "node --version",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "run migrations for db",
+      "command": "npm run migrate",
+      "risky": false,
+      "tags": [
+        "dev",
+        "db"
+      ]
+    },
+    {
+      "input": "who modified line 20 of styles.css",
+      "command": "git blame -L 20,20 styles.css",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show last commit id",
+      "command": "git rev-parse HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list local git branches",
+      "command": "git branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list branches that are merged",
+      "command": "git branch --merged",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "see changes made by user alice",
+      "command": "git log --author='alice'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show free memory",
+      "command": "free -m",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "check internet connectivity",
+      "command": "ping 8.8.8.8",
+      "risky": false,
+      "tags": [
+        "system",
+        "net"
+      ]
+    },
+    {
+      "input": "display environment vars",
+      "command": "env",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "show system uptime",
+      "command": "uptime",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "view calendar",
+      "command": "cal",
+      "risky": false,
+      "tags": [
+        "system",
+        "ui"
+      ]
+    },
+    {
+      "input": "delete all files starting with test",
+      "command": "rm test*",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove old backup folders",
+      "command": "rm -rf backup_*",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "erase the desktop folder",
+      "command": "rm -rf ~/Desktop/*",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove the target directory",
+      "command": "rm -rf target",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete the swap file",
+      "command": "rm .swp",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "git rebase the last 5 commits",
+      "command": "git rebase -i HEAD~5",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push local main to remote main",
+      "command": "git push origin main:main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "rename the branch to production",
+      "command": "git branch -m production",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "checkout the previous branch",
+      "command": "git checkout -",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "merge without fast-forward",
+      "command": "git merge --no-ff dev",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run yarn start",
+      "command": "yarn start",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "update all yarn packages",
+      "command": "yarn upgrade",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "run jest tests",
+      "command": "npx jest",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "check rust version",
+      "command": "rustc --version",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "compile rust project",
+      "command": "cargo build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "git log with stats",
+      "command": "git log --stat",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show me the reflog",
+      "command": "git reflog",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "diff between 2 tags",
+      "command": "git diff v1..v2",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "see my last commit message",
+      "command": "git log -1 --pretty=%B",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find commits by certain message",
+      "command": "git log --grep='feature X'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list folder content in reverse",
+      "command": "ls -r",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "find all folders",
+      "command": "find . -type d",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "search for text in files",
+      "command": "grep 'text' *",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "check disk space",
+      "command": "df -h",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "show top 10 processes",
+      "command": "top -o %CPU | head -n 10",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "remove the python virtual environment",
+      "command": "rm -rf venv",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete all .tmp files",
+      "command": "rm *.tmp",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the current project folder",
+      "command": "rm -rf .",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove old downloads",
+      "command": "rm ~/Downloads/*.dmg",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete the logs folder",
+      "command": "rm -rf logs",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "git pull origin master",
+      "command": "git pull origin master",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "remove local branch force",
+      "command": "git branch -D old-branch",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "git push to specific remote",
+      "command": "git push production main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "set remote tracking branch",
+      "command": "git branch --set-upstream-to=origin/main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "reset a single file to head",
+      "command": "git checkout HEAD file.js",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run production build",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "start redis server",
+      "command": "redis-server",
+      "risky": false,
+      "tags": [
+        "dev",
+        "service"
+      ]
+    },
+    {
+      "input": "stop redis server",
+      "command": "redis-cli shutdown",
+      "risky": true,
+      "tags": [
+        "dev",
+        "service"
+      ]
+    },
+    {
+      "input": "run make command",
+      "command": "make",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "install global package",
+      "command": "npm install -g serverless",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "how many files changed in last commit",
+      "command": "git diff-tree --no-commit-id --name-only -r HEAD | wc -l",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list files by modification time",
+      "command": "ls -lt",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "search all files for email addresses",
+      "command": "grep -rE \"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,4}\" .",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "open current directory in finder",
+      "command": "open .",
+      "risky": false,
+      "tags": [
+        "system",
+        "ui"
+      ]
+    },
+    {
+      "input": "display bash history",
+      "command": "history",
+      "risky": false,
+      "tags": [
+        "system",
+        "history"
+      ]
+    },
+    {
+      "input": "remove the data.sqlite database",
+      "command": "rm data.sqlite",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "clear out the node modules",
+      "command": "rm -rf node_modules",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete all git stash entries",
+      "command": "git stash clear",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "force delete all local branches",
+      "command": "git branch | grep -v 'main' | xargs git branch -D",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "remove public directory",
+      "command": "rm -rf public",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "rebase on top of upstream main",
+      "command": "git fetch upstream && git rebase upstream/main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "stage only the deleted files",
+      "command": "git add -u",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "amend commit without changing message",
+      "command": "git commit --amend --no-edit",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push to branch on origin",
+      "command": "git push origin feat-branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "checkout specific commit",
+      "command": "git checkout abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "check python version",
+      "command": "python --version",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "install pip requirements",
+      "command": "pip install -r requirements.txt",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "run npm test in watch mode",
+      "command": "npm test -- --watch",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "build docker image",
+      "command": "docker build -t my-app .",
+      "risky": false,
+      "tags": [
+        "dev",
+        "docker"
+      ]
+    },
+    {
+      "input": "run docker image",
+      "command": "docker run -p 3000:3000 my-app",
+      "risky": false,
+      "tags": [
+        "dev",
+        "docker"
+      ]
+    },
+    {
+      "input": "show me the diff of last 2 commits",
+      "command": "git diff HEAD~2 HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all git aliases",
+      "command": "git config --get-regexp alias",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show which files are in git ignore",
+      "command": "cat .gitignore",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "check who is logged in",
+      "command": "who",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "show cpu info",
+      "command": "lscpu",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "list processes of user",
+      "command": "ps -u $USER",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "show network interfaces",
+      "command": "ifconfig",
+      "risky": false,
+      "tags": [
+        "system",
+        "net"
+      ]
+    },
+    {
+      "input": "print path variable",
+      "command": "echo $PATH",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "delete the entire project folder",
+      "command": "rm -rf .",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the docker cache",
+      "command": "docker system prune -a",
+      "risky": true,
+      "tags": [
+        "dev",
+        "docker"
+      ]
+    },
+    {
+      "input": "delete all logs older than 7 days",
+      "command": "find . -name '*.log' -mtime +7 -delete",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove specific file permanently",
+      "command": "rm secrets.json",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "force delete the dist folder",
+      "command": "rm -rf dist",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "git rebase master",
+      "command": "git rebase master",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "set remote origin url",
+      "command": "git remote set-url origin [suspicious link removed]",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push to origin develop branch",
+      "command": "git push origin develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "create a branch and switch to it",
+      "command": "git checkout -b new-feat",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "git pull with pruning",
+      "command": "git pull --prune",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run tests with coverage",
+      "command": "npm test -- --coverage",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "run eslint on src folder",
+      "command": "npx eslint src",
+      "risky": false,
+      "tags": [
+        "dev",
+        "lint"
+      ]
+    },
+    {
+      "input": "start the dev server with yarn",
+      "command": "yarn dev",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install dev dependencies only",
+      "command": "npm install --only=dev",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "check package lock file for changes",
+      "command": "git diff package-lock.json",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show me commit history with patches",
+      "command": "git log -p",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commit counts per user",
+      "command": "git shortlog -sn",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "see what branches have been merged into main",
+      "command": "git branch --merged main",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find out when this line was added",
+      "command": "git blame -L 100,100 index.js",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show the last 3 tags",
+      "command": "git tag | tail -n 3",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list files by extension",
+      "command": "ls *.js",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "find all images",
+      "command": "find . -name '*.png' -o -name '*.jpg'",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "get file size of main.py",
+      "command": "ls -lh main.py",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "change directory to home",
+      "command": "cd ~",
+      "risky": false,
+      "tags": [
+        "files",
+        "navigation"
+      ]
+    },
+    {
+      "input": "check current zsh version",
+      "command": "zsh --version",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "remove all logs in current directory",
+      "command": "rm *.log",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete project build folder",
+      "command": "rm -rf build",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the cache folder",
+      "command": "rm -rf .cache",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete all .DS_Store files recursively",
+      "command": "find . -name '.DS_Store' -delete",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "trash this readme",
+      "command": "rm README.md",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "git merge the dev branch",
+      "command": "git merge dev",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "add all files and commit with message",
+      "command": "git commit -am 'quick update'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "switch back to master",
+      "command": "git checkout master",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push local main to origin master",
+      "command": "git push origin main:master",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "remove a file from tracking",
+      "command": "git rm --cached sensitive.txt",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run the webpack dev server",
+      "command": "npx webpack-dev-server",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "build the java project with gradle",
+      "command": "./gradlew build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "start the docker containers in background",
+      "command": "docker-compose up -d",
+      "risky": false,
+      "tags": [
+        "dev",
+        "docker"
+      ]
+    },
+    {
+      "input": "check running docker containers",
+      "command": "docker ps",
+      "risky": false,
+      "tags": [
+        "dev",
+        "docker"
+      ]
+    },
+    {
+      "input": "list docker images",
+      "command": "docker images",
+      "risky": false,
+      "tags": [
+        "dev",
+        "docker"
+      ]
+    },
+    {
+      "input": "show git log with graph and color",
+      "command": "git log --graph --oneline --all --color",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list files in human readable sizes",
+      "command": "ls -lh",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "find text in files and show line numbers",
+      "command": "grep -n 'pattern' *",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "display the system kernel version",
+      "command": "uname -a",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "show disk usage for each folder",
+      "command": "du -sh *",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "delete all .pyc files",
+      "command": "find . -name '*.pyc' -delete",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove this junk folder",
+      "command": "rm -rf junk",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete the entire database backup",
+      "command": "rm backup.sql",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove the test results",
+      "command": "rm -rf test-results",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "clear out my temp files",
+      "command": "rm -rf /tmp/*",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "git stash apply the first one",
+      "command": "git stash apply stash@{0}",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "cherry pick a range of commits",
+      "command": "git cherry-pick A..B",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "reset a branch back two commits",
+      "command": "git reset --hard HEAD~2",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "rename origin to old-origin",
+      "command": "git remote rename origin old-origin",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "clean git directory of untracked files",
+      "command": "git clean -f",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run tests and exit on failure",
+      "command": "npm test -- --bail",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "check for npm package security issues",
+      "command": "npm audit",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "install latest package version",
+      "command": "npm install lodash@latest",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "generate a random string for development",
+      "command": "openssl rand -base64 32",
+      "risky": false,
+      "tags": [
+        "dev",
+        "util"
+      ]
+    },
+    {
+      "input": "pretty print a json file",
+      "command": "cat data.json | python -m json.tool",
+      "risky": false,
+      "tags": [
+        "dev",
+        "util"
+      ]
+    },
+    {
+      "input": "git show changes in file for last commit",
+      "command": "git show HEAD:file.txt",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list branches with descriptions",
+      "command": "git branch -v",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who committed the most in this repo?",
+      "command": "git shortlog -sn --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show me the commit graph",
+      "command": "git log --graph --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find files modified today",
+      "command": "find . -mtime -1",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "show disk usage for current folder only",
+      "command": "du -sh",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "list only directories here",
+      "command": "ls -d */",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "copy and overwrite existing file",
+      "command": "cp -f source target",
+      "risky": false,
+      "tags": [
+        "files",
+        "copy"
+      ]
+    },
+    {
+      "input": "view last modified file",
+      "command": "ls -t | head -n 1",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "delete all node modules recursively",
+      "command": "find . -name 'node_modules' -type d -prune -exec rm -rf '{}' +",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove all logs from system",
+      "command": "sudo rm -rf /var/log/*",
+      "risky": true,
+      "tags": [
+        "system",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete the old project repository",
+      "command": "rm -rf ~/old-repo",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove temporary download files",
+      "command": "rm *.tmp",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the current user directory",
+      "command": "rm -rf ~/*",
+      "risky": true,
+      "tags": [
+        "system",
+        "delete"
+      ]
+    },
+    {
+      "input": "git pull rebase from main",
+      "command": "git pull --rebase origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "abort a git rebase",
+      "command": "git rebase --abort",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "delete a tag from origin",
+      "command": "git push origin --delete v1.0",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "reset hard to specific commit",
+      "command": "git reset --hard abc1234",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "apply stash number 2",
+      "command": "git stash apply stash@{2}",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "install local packages with npm",
+      "command": "npm install .",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "run linting on a specific file",
+      "command": "npx eslint index.js",
+      "risky": false,
+      "tags": [
+        "dev",
+        "lint"
+      ]
+    },
+    {
+      "input": "format code using prettier",
+      "command": "npx prettier --write .",
+      "risky": false,
+      "tags": [
+        "dev",
+        "format"
+      ]
+    },
+    {
+      "input": "start a node shell",
+      "command": "node",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "check yarn version",
+      "command": "yarn --version",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "show commit log for last 2 days",
+      "command": "git log --since='2 days ago'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find commits by author email",
+      "command": "git log --author='email@example.com'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show diff between main and head",
+      "command": "git diff main..HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list git config settings for user",
+      "command": "git config --global --list",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "see my branch tracking info",
+      "command": "git branch -vv",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show current directory permissions",
+      "command": "ls -ld .",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "find all shell scripts",
+      "command": "find . -name '*.sh'",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "print the first 50 lines of a file",
+      "command": "head -n 50 file.txt",
+      "risky": false,
+      "tags": [
+        "files",
+        "read"
+      ]
+    },
+    {
+      "input": "count files in home directory",
+      "command": "ls ~ | wc -l",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "view path in one line per directory",
+      "command": "echo $PATH | tr ':' '\n'",
+      "risky": false,
+      "tags": [
+        "system",
+        "info"
+      ]
+    },
+    {
+      "input": "delete all files in current folder",
+      "command": "rm *",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove all python bytecode",
+      "command": "find . -name '*.pyc' -delete",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the git cache",
+      "command": "git rm -r --cached .",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "delete the logs subdirectory",
+      "command": "rm -rf logs/",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove file named data.old",
+      "command": "rm data.old",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "revert all changes to a file",
+      "command": "git checkout -- file.txt",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "git pull from origin develop",
+      "command": "git pull origin develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push current branch to origin",
+      "command": "git push origin HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "merge main into current branch",
+      "command": "git merge main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "delete the local main branch",
+      "command": "git branch -d main",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run build in production mode",
+      "command": "npm run build:prod",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "start my project with yarn",
+      "command": "yarn start",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "run test coverage report",
+      "command": "npm run coverage",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "install typescript globally",
+      "command": "npm install -g typescript",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "generate ssh key",
+      "command": "ssh-keygen -t rsa -b 4096",
+      "risky": false,
+      "tags": [
+        "system",
+        "security"
+      ]
+    },
+    {
+      "input": "show commit log for specific user",
+      "command": "git log --author='John Doe'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find commits with the word security",
+      "command": "git log --grep='security'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list local and remote branches",
+      "command": "git branch -a",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show me the diff for README.md",
+      "command": "git diff README.md",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show the last tag",
+      "command": "git describe --tags --abbrev=0",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list files in current directory",
+      "command": "ls",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "find all java files in src",
+      "command": "find src -name '*.java'",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "make a directory for build files",
+      "command": "mkdir build",
+      "risky": false,
+      "tags": [
+        "files",
+        "create"
+      ]
+    },
+    {
+      "input": "show who owns this file",
+      "command": "ls -l file.txt | awk '{print $3}'",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "print the last 10 commands",
+      "command": "history | tail -n 10",
+      "risky": false,
+      "tags": [
+        "system",
+        "history"
+      ]
+    },
+    {
+      "input": "delete all files in temp folder",
+      "command": "rm -rf temp/*",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the old project",
+      "command": "rm -rf old-project",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove all executable files",
+      "command": "find . -executable -type f -delete",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete this directory",
+      "command": "rm -rf .",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove all git tags",
+      "command": "git tag | xargs git tag -d",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "rebase current branch onto develop",
+      "command": "git rebase develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "checkout the main branch and pull",
+      "command": "git checkout main && git pull",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push all branches to origin",
+      "command": "git push origin --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "delete remote branch named feature",
+      "command": "git push origin --delete feature",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "squash commits and commit",
+      "command": "git commit --squash",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run linting for javascript",
+      "command": "npm run lint:js",
+      "risky": false,
+      "tags": [
+        "dev",
+        "lint"
+      ]
+    },
+    {
+      "input": "run my unit tests",
+      "command": "npm test",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "start the backend server",
+      "command": "npm run server",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "build my react app",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "install nodemon globally",
+      "command": "npm install -g nodemon",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "show commit history for specific file",
+      "command": "git log -- filename",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all branches not merged",
+      "command": "git branch --no-merged",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "see my staged changes for commit",
+      "command": "git diff --staged",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who modified line 50 of app.js",
+      "command": "git blame -L 50,50 app.js",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commit log as a graph with dates",
+      "command": "git log --graph --oneline --all --date=short",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list folder content in a long format",
+      "command": "ls -l",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "find all hidden files",
+      "command": "find . -name '.*'",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "create a file for storing logs",
+      "command": "touch logs.txt",
+      "risky": false,
+      "tags": [
+        "files",
+        "create"
+      ]
+    },
+    {
+      "input": "rename folder old to new",
+      "command": "mv old new",
+      "risky": false,
+      "tags": [
+        "files",
+        "move"
+      ]
+    },
+    {
+      "input": "show current working directory",
+      "command": "pwd",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "delete all files in the build folder",
+      "command": "rm -rf build/*",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the system caches",
+      "command": "sudo rm -rf /var/cache/*",
+      "risky": true,
+      "tags": [
+        "system",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove old backup files ending in .bak",
+      "command": "rm *.bak",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete my personal notes folder",
+      "command": "rm -rf ~/notes",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove this file permanently",
+      "command": "rm file.txt",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "git pull origin main and rebase",
+      "command": "git pull --rebase origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "stage only my current changes",
+      "command": "git add .",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "commit with specific message",
+      "command": "git commit -m 'initial commit'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push local changes to remote",
+      "command": "git push",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "create a new branch from current",
+      "command": "git checkout -b new-branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run my project in dev mode",
+      "command": "npm run dev",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install npm packages for project",
+      "command": "npm install",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "run specific test suite",
+      "command": "npm test -- tests/auth.test.js",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "start docker containers with compose",
+      "command": "docker-compose up",
+      "risky": false,
+      "tags": [
+        "dev",
+        "docker"
+      ]
+    },
+    {
+      "input": "check docker container logs",
+      "command": "docker logs container_id",
+      "risky": false,
+      "tags": [
+        "dev",
+        "docker"
+      ]
+    },
+    {
+      "input": "see commit log for last 10 commits",
+      "command": "git log -10",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list remote repositories",
+      "command": "git remote",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show me the commit that added this file",
+      "command": "git log --diff-filter=A -- filename",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show diff between last commit and head",
+      "command": "git diff HEAD~1 HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list git tags",
+      "command": "git tag",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list folder content and sizes",
+      "command": "ls -lh",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "find all python files in current folder",
+      "command": "find . -name '*.py'",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "show me where i am",
+      "command": "pwd",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "create a new directory called data",
+      "command": "mkdir data",
+      "risky": false,
+      "tags": [
+        "files",
+        "create"
+      ]
+    },
+    {
+      "input": "list all shell scripts in current directory",
+      "command": "ls *.sh",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "delete the entire dist directory",
+      "command": "rm -rf dist",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove all files in current folder recursively",
+      "command": "rm -rf *",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the node modules folder",
+      "command": "rm -rf node_modules",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete all .log files in this directory",
+      "command": "rm *.log",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove the test folder",
+      "command": "rm -rf tests",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "git rebase my branch on origin main",
+      "command": "git rebase origin/main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "reset my current changes in git",
+      "command": "git reset --hard",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "checkout the development branch",
+      "command": "git checkout develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push local changes to origin master",
+      "command": "git push origin master",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "merge develop into main branch",
+      "command": "git merge develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run npm start",
+      "command": "npm start",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install all project dependencies",
+      "command": "npm install",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "run tests for the whole project",
+      "command": "npm test",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "build my project",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "check current branch tracking",
+      "command": "git branch -vv",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commit log for last 5 commits",
+      "command": "git log -n 5",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find commits by message part",
+      "command": "git log --grep='fix'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list local git branches and their status",
+      "command": "git branch -v",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show me the diff of current changes",
+      "command": "git diff",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who committed this file last?",
+      "command": "git log -1 --pretty=format:'%an' -- filename",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all files in a tree structure",
+      "command": "tree",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "find all javascript files",
+      "command": "find . -name '*.js'",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "create a file for storing configuration",
+      "command": "touch config.json",
+      "risky": false,
+      "tags": [
+        "files",
+        "create"
+      ]
+    },
+    {
+      "input": "show the last 100 lines of logs",
+      "command": "tail -n 100 app.log",
+      "risky": false,
+      "tags": [
+        "files",
+        "read"
+      ]
+    },
+    {
+      "input": "copy file from source to dest",
+      "command": "cp source.txt dest.txt",
+      "risky": false,
+      "tags": [
+        "files",
+        "copy"
+      ]
+    },
+    {
+      "input": "delete all files in the current directory",
+      "command": "rm *",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the old logs directory",
+      "command": "rm -rf old-logs",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove all .tmp files in this folder",
+      "command": "rm *.tmp",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete this file",
+      "command": "rm file.txt",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove the data folder and all contents",
+      "command": "rm -rf data",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "git pull from master branch",
+      "command": "git pull origin master",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "add all changes to git",
+      "command": "git add .",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "commit changes with message",
+      "command": "git commit -m 'update message'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push current branch to origin main",
+      "command": "git push origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "checkout a new branch and switch",
+      "command": "git checkout -b new-feature",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run npm build",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "install latest dependencies",
+      "command": "npm install",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "run tests for project",
+      "command": "npm test",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "start dev server",
+      "command": "npm start",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "check node and npm versions",
+      "command": "node -v && npm -v",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "show commit history of current branch",
+      "command": "git log",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all branches",
+      "command": "git branch -a",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show diff between main and develop",
+      "command": "git diff main..develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "see commit log graph",
+      "command": "git log --graph --oneline --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who modified line 10 in index.js",
+      "command": "git blame -L 10,10 index.js",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list folder content in human readable format",
+      "command": "ls -lh",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "find all png images here",
+      "command": "find . -name '*.png'",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "where is the current directory",
+      "command": "pwd",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "create folder logs",
+      "command": "mkdir logs",
+      "risky": false,
+      "tags": [
+        "files",
+        "create"
+      ]
+    },
+    {
+      "input": "show all text files in current directory",
+      "command": "ls *.txt",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "delete all files in the tmp directory",
+      "command": "rm -rf tmp/*",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the old data directory",
+      "command": "rm -rf old-data",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove all .tmp files in this folder",
+      "command": "rm *.tmp",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete file test.txt",
+      "command": "rm test.txt",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove folder assets and its contents",
+      "command": "rm -rf assets",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "git pull from origin",
+      "command": "git pull origin",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "add all files and commit",
+      "command": "git add . && git commit -m 'update'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push current branch to remote",
+      "command": "git push origin HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "checkout existing branch main",
+      "command": "git checkout main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "merge main branch into current",
+      "command": "git merge main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run build script with npm",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "install dependencies with yarn",
+      "command": "yarn install",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "run all tests using npm",
+      "command": "npm test",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "start dev server using npm",
+      "command": "npm run start:dev",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "check node and yarn versions",
+      "command": "node -v && yarn -v",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "show commit history of author Alice",
+      "command": "git log --author='Alice'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all local branches",
+      "command": "git branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show diff between main and feature",
+      "command": "git diff main..feature",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "see my staged changes for commit",
+      "command": "git diff --cached",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who committed index.html last",
+      "command": "git log -1 index.html",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list folder content in tree",
+      "command": "tree",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "find all css files",
+      "command": "find . -name '*.css'",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "show current path",
+      "command": "pwd",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "create folder dist",
+      "command": "mkdir dist",
+      "risky": false,
+      "tags": [
+        "files",
+        "create"
+      ]
+    },
+    {
+      "input": "show me all json files in current directory",
+      "command": "ls *.json",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "delete all files in the logs folder",
+      "command": "rm -rf logs/*",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "nuke the temporary assets folder",
+      "command": "rm -rf temp-assets",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove all .log files in this folder",
+      "command": "rm *.log",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete file notes.md",
+      "command": "rm notes.md",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove folder build and all contents",
+      "command": "rm -rf build",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "git pull from master",
+      "command": "git pull origin master",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "add all files and commit with a message",
+      "command": "git add . && git commit -m 'new commit'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push current branch to main",
+      "command": "git push origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "checkout a new branch named bugfix",
+      "command": "git checkout -b bugfix",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "merge branch feature into main",
+      "command": "git checkout main && git merge feature",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run the start script",
+      "command": "npm start",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install npm modules",
+      "command": "npm install",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "run my project tests",
+      "command": "npm test",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "build my project for production",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "check node version",
+      "command": "node -v",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "show commit history",
+      "command": "git log",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list local branches",
+      "command": "git branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show me the diff",
+      "command": "git diff",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "see commit log graph view",
+      "command": "git log --graph --oneline --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who modified line 20 in server.js",
+      "command": "git blame -L 20,20 server.js",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all files",
+      "command": "ls -a",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "find all python files",
+      "command": "find . -name '*.py'",
+      "risky": false,
+      "tags": [
+        "files",
+        "search"
+      ]
+    },
+    {
+      "input": "where is the current folder",
+      "command": "pwd",
+      "risky": false,
+      "tags": [
+        "files",
+        "info"
+      ]
+    },
+    {
+      "input": "create folder images",
+      "command": "mkdir images",
+      "risky": false,
+      "tags": [
+        "files",
+        "create"
+      ]
+    },
+    {
+      "input": "show me all md files in current directory",
+      "command": "ls *.md",
+      "risky": false,
+      "tags": [
+        "files",
+        "list"
+      ]
+    },
+    {
+      "input": "delete all files in current folder",
+      "command": "rm *",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove the old-build directory and its contents",
+      "command": "rm -rf old-build",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete all .log files in this directory",
+      "command": "rm *.log",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "delete file data.csv",
+      "command": "rm data.csv",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "remove folder tests and all contents",
+      "command": "rm -rf tests",
+      "risky": true,
+      "tags": [
+        "files",
+        "delete"
+      ]
+    },
+    {
+      "input": "git pull origin main",
+      "command": "git pull origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "add all files and commit with message update",
+      "command": "git add . && git commit -m 'update'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push to origin master",
+      "command": "git push origin master",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "checkout branch feature",
+      "command": "git checkout feature",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "merge feature into main",
+      "command": "git checkout main && git merge feature",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "nuke the node modules and lockfile then reinstall",
+      "command": "rm -rf node_modules package-lock.json && npm install",
+      "risky": true,
+      "tags": [
+        "node",
+        "cleanup"
+      ]
+    },
+    {
+      "input": "run .net project in watch mode",
+      "command": "dotnet watch run",
+      "risky": false,
+      "tags": [
+        ".net",
+        "dev"
+      ]
+    },
+    {
+      "input": "compile java file and run the class",
+      "command": "javac Main.java && java Main",
+      "risky": false,
+      "tags": [
+        "java",
+        "build"
+      ]
+    },
+    {
+      "input": "build go binary for linux",
+      "command": "GOOS=linux go build -o app",
+      "risky": false,
+      "tags": [
+        "go",
+        "build"
+      ]
+    },
+    {
+      "input": "kill all java processes",
+      "command": "pkill -9 java",
+      "risky": true,
+      "tags": [
+        "system",
+        "terminal"
+      ]
+    },
+    {
+      "input": "list all env vars starting with ASPNET",
+      "command": "printenv | grep ASPNET",
+      "risky": false,
+      "tags": [
+        ".net",
+        "env"
+      ]
+    },
+    {
+      "input": "initialize a new go module",
+      "command": "go mod init example.com/app",
+      "risky": false,
+      "tags": [
+        "go",
+        "init"
+      ]
+    },
+    {
+      "input": "clean the dotnet build artifacts",
+      "command": "dotnet clean",
+      "risky": false,
+      "tags": [
+        ".net",
+        "cleanup"
+      ]
+    },
+    {
+      "input": "show me open ports and who is using them",
+      "command": "sudo lsof -i -P -n | grep LISTEN",
+      "risky": false,
+      "tags": [
+        "terminal",
+        "network"
+      ]
+    },
+    {
+      "input": "run maven tests and skip checks",
+      "command": "mvn test -DskipTests=false",
+      "risky": false,
+      "tags": [
+        "java",
+        "test"
+      ]
+    },
+    {
+      "input": "check node version and path",
+      "command": "node -v && which node",
+      "risky": false,
+      "tags": [
+        "node",
+        "info"
+      ]
+    },
+    {
+      "input": "create a dummy file of 1GB size",
+      "command": "dd if=/dev/zero of=testfile bs=1G count=1",
+      "risky": true,
+      "tags": [
+        "terminal",
+        "filesystem"
+      ]
+    },
+    {
+      "input": "run dotnet migrations update",
+      "command": "dotnet ef database update",
+      "risky": true,
+      "tags": [
+        ".net",
+        "db"
+      ]
+    },
+    {
+      "input": "format all go files in current dir",
+      "command": "go fmt ./...",
+      "risky": false,
+      "tags": [
+        "go",
+        "format"
+      ]
+    },
+    {
+      "input": "list jar file contents",
+      "command": "jar -tf app.jar",
+      "risky": false,
+      "tags": [
+        "java",
+        "read"
+      ]
+    },
+    {
+      "input": "check for global npm vulnerabilities",
+      "command": "npm audit -g",
+      "risky": false,
+      "tags": [
+        "node",
+        "security"
+      ]
+    },
+    {
+      "input": "shutdown computer in 10 minutes",
+      "command": "sudo shutdown +10",
+      "risky": true,
+      "tags": [
+        "terminal",
+        "system"
+      ]
+    },
+    {
+      "input": "install dotnet tool for entity framework",
+      "command": "dotnet tool install --global dotnet-ef",
+      "risky": false,
+      "tags": [
+        ".net",
+        "install"
+      ]
+    },
+    {
+      "input": "download file with curl and follow redirects",
+      "command": "curl -L -O https://example.com/file.zip",
+      "risky": false,
+      "tags": [
+        "terminal",
+        "network"
+      ]
+    },
+    {
+      "input": "run go tests with race condition detection",
+      "command": "go test -race ./...",
+      "risky": false,
+      "tags": [
+        "go",
+        "test"
+      ]
+    },
+    {
+      "input": "search for text recursively ignoring case",
+      "command": "grep -ri 'search_term' .",
+      "risky": false,
+      "tags": [
+        "terminal",
+        "search"
+      ]
+    },
+    {
+      "input": "list all node versions installed via nvm",
+      "command": "nvm ls",
+      "risky": false,
+      "tags": [
+        "node",
+        "tool"
+      ]
+    },
+    {
+      "input": "reboot the system immediately",
+      "command": "sudo reboot",
+      "risky": true,
+      "tags": [
+        "terminal",
+        "system"
+      ]
+    },
+    {
+      "input": "build .net project for release",
+      "command": "dotnet build -c Release",
+      "risky": false,
+      "tags": [
+        ".net",
+        "build"
+      ]
+    },
+    {
+      "input": "check go dependencies for updates",
+      "command": "go list -u -m all",
+      "risky": false,
+      "tags": [
+        "go",
+        "check"
+      ]
+    },
+    {
+      "input": "run gradle task clean build",
+      "command": "./gradlew clean build",
+      "risky": false,
+      "tags": [
+        "java",
+        "build"
+      ]
+    },
+    {
+      "input": "show me history for specific command",
+      "command": "history | grep 'docker'",
+      "risky": false,
+      "tags": [
+        "terminal",
+        "history"
+      ]
+    },
+    {
+      "input": "set node environment to production",
+      "command": "export NODE_ENV=production",
+      "risky": false,
+      "tags": [
+        "node",
+        "env"
+      ]
+    },
+    {
+      "input": "delete all docker containers that are stopped",
+      "command": "docker container prune",
+      "risky": true,
+      "tags": [
+        "terminal",
+        "docker"
+      ]
+    },
+    {
+      "input": "trust the dotnet dev certs",
+      "command": "dotnet dev-certs https --trust",
+      "risky": false,
+      "tags": [
+        ".net",
+        "security"
+      ]
+    },
+    {
+      "input": "install go binary to GOBIN",
+      "command": "go install ./...",
+      "risky": false,
+      "tags": [
+        "go",
+        "install"
+      ]
+    },
+    {
+      "input": "find and delete all empty directories",
+      "command": "find . -type d -empty -delete",
+      "risky": true,
+      "tags": [
+        "terminal",
+        "cleanup"
+      ]
+    },
+    {
+      "input": "check java version",
+      "command": "java -version",
+      "risky": false,
+      "tags": [
+        "java",
+        "info"
+      ]
+    },
+    {
+      "input": "npm link this package",
+      "command": "npm link",
+      "risky": false,
+      "tags": [
+        "node",
+        "dev"
+      ]
+    },
+    {
+      "input": "watch the last 50 lines of a log file",
+      "command": "tail -f -n 50 app.log",
+      "risky": false,
+      "tags": [
+        "terminal",
+        "monitoring"
+      ]
+    },
+    {
+      "input": "list dotnet sdks installed",
+      "command": "dotnet --list-sdks",
+      "risky": false,
+      "tags": [
+        ".net",
+        "info"
+      ]
+    },
+    {
+      "input": "remove go unused dependencies",
+      "command": "go mod tidy",
+      "risky": false,
+      "tags": [
+        "go",
+        "cleanup"
+      ]
+    },
+    {
+      "input": "generate a self-signed certificate",
+      "command": "openssl req -x509 -newkey rsa:4096 -keyout key.pem -out cert.pem -days 365",
+      "risky": false,
+      "tags": [
+        "terminal",
+        "security"
+      ]
+    },
+    {
+      "input": "run a jar with 2GB memory limit",
+      "command": "java -Xmx2g -jar app.jar",
+      "risky": false,
+      "tags": [
+        "java",
+        "run"
+      ]
+    },
+    {
+      "input": "force delete the node modules folder",
+      "command": "rm -rf node_modules",
+      "risky": true,
+      "tags": [
+        "node",
+        "delete"
+      ]
+    },
+    {
+      "input": "alias cls to clear the terminal",
+      "command": "alias cls='clear'",
+      "risky": false,
+      "tags": [
+        "terminal",
+        "config"
+      ]
+    },
+    {
+      "input": "create a new webapi project in .net",
+      "command": "dotnet new webapi -n MyApi",
+      "risky": false,
+      "tags": [
+        ".net",
+        "init"
+      ]
+    },
+    {
+      "input": "download a file with wget",
+      "command": "wget http://site.com/data.zip",
+      "risky": false,
+      "tags": [
+        "terminal",
+        "network"
+      ]
+    },
+    {
+      "input": "show me my ip address",
+      "command": "curl ifconfig.me",
+      "risky": false,
+      "tags": [
+        "terminal",
+        "network"
+      ]
+    },
+    {
+      "input": "build go app for windows",
+      "command": "GOOS=windows go build",
+      "risky": false,
+      "tags": [
+        "go",
+        "build"
+      ]
+    },
+    {
+      "input": "run maven install",
+      "command": "mvn install",
+      "risky": false,
+      "tags": [
+        "java",
+        "build"
+      ]
+    },
+    {
+      "input": "kill process by name node",
+      "command": "killall node",
+      "risky": true,
+      "tags": [
+        "node",
+        "system"
+      ]
+    },
+    {
+      "input": "run dotnet project on specific port",
+      "command": "dotnet run --urls=http://localhost:5001",
+      "risky": false,
+      "tags": [
+        ".net",
+        "run"
+      ]
+    },
+    {
+      "input": "show directory tree up to 2 levels",
+      "command": "tree -L 2",
+      "risky": false,
+      "tags": [
+        "terminal",
+        "filesystem"
+      ]
+    },
+    {
+      "input": "update npm to latest version",
+      "command": "npm install -g npm@latest",
+      "risky": false,
+      "tags": [
+        "node",
+        "install"
+      ]
+    }
+  ]
