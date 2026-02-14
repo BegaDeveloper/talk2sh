@@ -16,6 +16,9 @@ func DetectRunCommand(workingDirectory string) string {
 		return "yarn start"
 	}
 	if fileExists(filepath.Join(workingDirectory, "go.mod")) {
+		if command := detectGoCommandEntrypoint(workingDirectory); command != "" {
+			return command
+		}
 		return "go run ."
 	}
 	if fileExists(filepath.Join(workingDirectory, "Cargo.toml")) {
@@ -26,6 +29,24 @@ func DetectRunCommand(workingDirectory string) string {
 	}
 	if fileExists(filepath.Join(workingDirectory, "requirements.txt")) {
 		return "python main.py"
+	}
+	return ""
+}
+
+func detectGoCommandEntrypoint(workingDirectory string) string {
+	commandsDirectory := filepath.Join(workingDirectory, "cmd")
+	entries, err := os.ReadDir(commandsDirectory)
+	if err != nil {
+		return ""
+	}
+	for _, entry := range entries {
+		if !entry.IsDir() {
+			continue
+		}
+		mainPath := filepath.Join(commandsDirectory, entry.Name(), "main.go")
+		if fileExists(mainPath) {
+			return "go run ./cmd/" + entry.Name()
+		}
 	}
 	return ""
 }

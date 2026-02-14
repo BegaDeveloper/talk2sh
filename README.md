@@ -55,11 +55,11 @@ Interactive REPL:
 talk2sh
 ```
 
-One-shot mode:
+One-shot mode (no flags needed):
 
 ```bash
-talk2sh --command "run this project"
-talk2sh --command "commit these changes and write a message"
+talk2sh run this project
+talk2sh commit these changes and write a message
 ```
 
 Dry run:

@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"os"
 	"os/signal"
+	"strings"
 	"syscall"
 
 	"github.com/your-org/talk2sh/internal/app"
@@ -25,6 +26,12 @@ func main() {
 	flag.BoolVar(&trainDataOnly, "print-training-summary", false, "Print training dataset summary and exit")
 	flag.StringVar(&generateModelfile, "generate-modelfile", "", "Generate an Ollama Modelfile at the provided path and exit")
 	flag.Parse()
+
+	// Allow short natural-language one-shot usage without flags:
+	// talk2sh run this project
+	if oneShot == "" && len(flag.Args()) > 0 {
+		oneShot = strings.TrimSpace(strings.Join(flag.Args(), " "))
+	}
 
 	cfg := config.Load()
 	cfg.AutoYes = autoYes
