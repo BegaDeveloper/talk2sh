@@ -1,0 +1,71 @@
+package main
+
+import (
+	"context"
+	"flag"
+	"fmt"
+	"os"
+	"os/signal"
+	"syscall"
+
+	"github.com/your-org/talk2sh/internal/app"
+	"github.com/your-org/talk2sh/internal/config"
+)
+
+func main() {
+	var oneShot string
+	var autoYes bool
+	var dryRun bool
+	var trainDataOnly bool
+	var generateModelfile string
+
+	flag.StringVar(&oneShot, "command", "", "Run one natural-language command and exit")
+	flag.BoolVar(&autoYes, "yes", false, "Skip confirmation prompts for risky commands")
+	flag.BoolVar(&dryRun, "dry-run", false, "Print generated shell command without executing it")
+	flag.BoolVar(&trainDataOnly, "print-training-summary", false, "Print training dataset summary and exit")
+	flag.StringVar(&generateModelfile, "generate-modelfile", "", "Generate an Ollama Modelfile at the provided path and exit")
+	flag.Parse()
+
+	cfg := config.Load()
+	cfg.AutoYes = autoYes
+	cfg.DryRun = dryRun
+
+	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
+	defer stop()
+
+	application, err := app.New(cfg)
+	if err != nil {
+		fmt.Fprintf(os.Stderr, "failed to initialize talk2sh: %v\n", err)
+		os.Exit(1)
+	}
+
+	if trainDataOnly {
+		if err := application.PrintTrainingSummary(); err != nil {
+			fmt.Fprintf(os.Stderr, "failed to print training summary: %v\n", err)
+			os.Exit(1)
+		}
+		return
+	}
+
+	if generateModelfile != "" {
+		if err := application.GenerateOllamaModelfile(generateModelfile); err != nil {
+			fmt.Fprintf(os.Stderr, "failed to generate modelfile: %v\n", err)
+			os.Exit(1)
+		}
+		fmt.Printf("Ollama Modelfile generated at %s\n", generateModelfile)
+		return
+	}
+
+	if oneShot != "" {
+		if err := application.HandleInput(ctx, oneShot); err != nil {
+			fmt.Fprintf(os.Stderr, "error: %v\n", err)
+			os.Exit(1)
+		}
+		return
+	}
+
+	if err := application.RunREPL(ctx); err != nil {
+		fmt.Fprintf(os.Stderr, "error: %v\n", err)
+		os.Exit(1)
+	}
+}

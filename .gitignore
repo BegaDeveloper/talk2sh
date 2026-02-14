@@ -1,0 +1,4 @@
+bin/
+dist/
+.DS_Store
+.talk2sh_history

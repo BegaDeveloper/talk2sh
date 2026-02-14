@@ -1,0 +1,39 @@
+project_name: talk2sh
+
+before:
+  hooks:
+    - go mod tidy
+    - go test ./...
+
+builds:
+  - id: talk2sh
+    main: ./cmd/talk2sh
+    binary: talk2sh
+    env:
+      - CGO_ENABLED=0
+    goos:
+      - linux
+      - darwin
+      - windows
+    goarch:
+      - amd64
+      - arm64
+
+archives:
+  - id: default
+    formats: [tar.gz]
+    format_overrides:
+      - goos: windows
+        formats: [zip]
+    files:
+      - README.md
+      - LICENSE
+      - data/training/intent_training_data.jsonl
+
+checksum:
+  name_template: "checksums.txt"
+
+release:
+  github:
+    owner: your-org
+    name: talk2sh

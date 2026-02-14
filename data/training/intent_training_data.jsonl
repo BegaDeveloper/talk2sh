@@ -1,0 +1,500 @@
+{"input": "now run this project", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "please search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "in current folder commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "now run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "remove file temp.txt quickly", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "run go app now", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "in this repo install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for me show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "install dependencies now", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "run this project in this repo", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "pull latest changes for me", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "quickly delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "remove file temp.txt please", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "push current branch quickly", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "for me run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "in current folder run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "commit changes with message initial commit now", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "quickly pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "for me format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "run this project for me", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "in this repo search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "quickly check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "delete folder build in current folder", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "list files now", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "in this repo show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "for me show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "now pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "in this repo push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "tail app logs now", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "show current directory in current folder", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "for me check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "create folder demo for me", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "in current folder run this project", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "create file notes.txt now", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "in this repo show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "please run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "in this repo show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "pull latest changes please", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "quickly create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "tail app logs for me", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "create folder demo now", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "for me install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "please create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "for me commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "run tests now", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "delete folder build please", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "in this repo tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "tail app logs for me", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "remove file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "in current folder install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "push current branch quickly", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "run go app now", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "delete folder build in current folder", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "in current folder tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "remove file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "show git branches in current folder", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "in this repo install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "pull latest changes now", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "check git status quickly", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "show git branches for me", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "in this repo run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "please show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "please push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "remove file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for me check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "in this repo remove file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "install dependencies in this repo", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "show git branches for me", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "quickly create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "in current folder tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "create new branch feature one for me", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "quickly run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "show current directory please", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "check git status please", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "delete folder build for me", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for me create new branch feature one", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "commit changes with message initial commit now", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "in current folder pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "show current directory now", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "in current folder create new branch feature one", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "in current folder commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "check git status now", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "for me push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "push current branch now", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "please run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "in current folder tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "format go code in this repo", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "run tests for me", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "run go app in current folder", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "create folder demo for me", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "pull latest changes please", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "please push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "in this repo format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "remove file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "check git status in this repo", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "show git branches for me", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "pull latest changes in current folder", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "install dependencies quickly", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "create file notes.txt quickly", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "in this repo list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "in current folder show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "tail app logs in this repo", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "quickly install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "commit changes with message initial commit for me", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "show current directory in current folder", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "remove file temp.txt in this repo", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "please remove file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "search for TODO comments in this repo", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "tail app logs now", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "remove file temp.txt now", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "create new branch feature one", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "quickly tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "for me check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "list files now", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "search for TODO comments for me", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "please pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "show git branches please", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "format go code quickly", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "pull latest changes quickly", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "show open ports please", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "pull latest changes in current folder", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "please run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "format go code quickly", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "now run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "remove file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "in current folder commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "tail app logs in this repo", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "now push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "install dependencies now", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "in current folder search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "in this repo run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "in current folder push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "tail app logs in current folder", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "remove file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "create folder demo for me", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "quickly format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "create new branch feature one", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "now run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "quickly create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "format go code please", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "now run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "install dependencies please", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "create new branch feature one quickly", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "run go app in current folder", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "in current folder run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "quickly delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "quickly show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "now run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "quickly run this project", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "run tests quickly", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "please format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "in current folder tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "show open ports quickly", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "show current directory quickly", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "create file notes.txt now", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "tail app logs quickly", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "tail app logs please", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "quickly run this project", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "run this project for me", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "search for TODO comments in current folder", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "run this project", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "quickly run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "show open ports please", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "please show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "in current folder commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "now search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "in this repo create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "run this project", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "now show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "create file notes.txt in this repo", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "show current directory in current folder", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "run this project now", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "push current branch please", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "tail app logs in current folder", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "in this repo check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "install dependencies in this repo", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "format go code please", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "for me create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for me run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "remove file temp.txt now", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "now search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "check git status now", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "tail app logs please", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "format go code please", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "please create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "please check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "show git branches now", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "quickly format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "run tests in this repo", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "please search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "in this repo push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "quickly create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "remove file temp.txt in current folder", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "delete folder build now", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "push current branch for me", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "in current folder show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "remove file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "quickly create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "run this project", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "please commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "delete folder build for me", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "quickly create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "delete folder build for me", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "check git status please", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "show current directory now", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "for me commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "run tests in this repo", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "in current folder delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "create file notes.txt please", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "in this repo push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "list files in current folder", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "create new branch feature one", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "create new branch feature one", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "in this repo install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "install dependencies in this repo", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "in this repo format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "create file notes.txt for me", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "check git status in this repo", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "remove file temp.txt please", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "run go app now", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "run tests in current folder", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "check git status for me", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "for me list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "show open ports please", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "remove file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "for me show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "in current folder delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "please create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "in this repo show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "check git status in this repo", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "delete folder build in current folder", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "please check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "now tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "show current directory quickly", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "now show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for me tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "for me check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "show open ports in current folder", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "search for TODO comments for me", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "run tests quickly", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "now run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "run go app please", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "now install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "list files quickly", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "quickly pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "run this project please", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "run tests please", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "now push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "push current branch in current folder", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "run this project now", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "please commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "show current directory please", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "quickly run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "run this project", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "search for TODO comments quickly", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "commit changes with message initial commit please", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "run go app for me", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "list files in this repo", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "quickly create new branch feature one", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "list files please", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "now pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "in current folder check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "quickly tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "show current directory now", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "pull latest changes in this repo", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "in current folder search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "create folder demo in this repo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "create folder demo now", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "for me list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "run this project", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "for me show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "for me show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "now check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "remove file temp.txt now", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "in this repo show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "quickly check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "show open ports in current folder", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "now tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "now pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "in this repo commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "in current folder show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "quickly show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "search for TODO comments for me", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "run this project quickly", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "quickly push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "show git branches in this repo", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "quickly install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "commit changes with message initial commit please", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "in this repo tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "now delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "remove file temp.txt quickly", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "tail app logs in this repo", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "in this repo create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "in this repo install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "show git branches", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "install dependencies for me", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "please list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "in this repo create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "show current directory now", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "run this project in this repo", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "format go code now", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "now create new branch feature one", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "for me run go app", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "in current folder run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "show open ports quickly", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "run this project", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "please tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "for me create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "install dependencies for me", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "please tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "run this project", "command": "npm run start", "risky": false, "tags": ["project", "run"]}
+{"input": "in current folder install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "in this repo format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "now pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "push current branch please", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "now check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "create folder demo now", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "in current folder tail app logs", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "now push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "in current folder check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "remove file temp.txt for me", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "install dependencies for me", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "create folder demo", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "list files in this repo", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please create new branch feature one", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "for me delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "format go code", "command": "gofmt -w .", "risky": false, "tags": ["go", "format"]}
+{"input": "run tests quickly", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "please run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "in current folder install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "in this repo push current branch", "command": "git push", "risky": false, "tags": ["git", "push"]}
+{"input": "install dependencies quickly", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "show open ports now", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "please commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "commit changes with message initial commit for me", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "create folder demo quickly", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "now search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "quickly commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "show current directory in current folder", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "create file notes.txt in this repo", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "for me check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "create folder demo please", "command": "mkdir -p demo", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "in this repo check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "tail app logs in current folder", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "quickly search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "in current folder list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "show git branches quickly", "command": "git branch -a", "risky": false, "tags": ["git", "branch"]}
+{"input": "please pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "run tests in this repo", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "install dependencies", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "please delete folder build", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "tail app logs quickly", "command": "tail -n 200 app.log", "risky": false, "tags": ["logs", "tail"]}
+{"input": "commit changes with message initial commit in this repo", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "in current folder check git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "run go app quickly", "command": "go run .", "risky": false, "tags": ["go", "run"]}
+{"input": "install dependencies in current folder", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "please search for TODO comments", "command": "rg \"TODO\" .", "risky": false, "tags": ["search", "rg"]}
+{"input": "create new branch feature one", "command": "git checkout -b feature-one", "risky": false, "tags": ["git", "branch"]}
+{"input": "commit changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "commit"]}
+{"input": "in this repo show open ports", "command": "lsof -i -P | grep LISTEN", "risky": false, "tags": ["network", "debug"]}
+{"input": "run tests", "command": "npm test", "risky": false, "tags": ["test", "node"]}
+{"input": "now pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "pull"]}
+{"input": "show current directory", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
