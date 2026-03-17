@@ -3,7 +3,7 @@ package parser
 import (
 	"context"
 
-	"github.com/your-org/talk2sh/internal/domain"
+	"github.com/BegaDeveloper/talk2sh/internal/domain"
 )
 
 type IntentParser interface {

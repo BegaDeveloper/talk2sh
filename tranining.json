@@ -5875,5 +5875,977 @@
         "node",
         "install"
       ]
-    }
+    },
+        {
+          "input": "show me all commits from this repo",
+          "command": "git log --oneline --decorate --graph --all",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show commit history",
+          "command": "git log --oneline",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "git history please",
+          "command": "git log --oneline",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "list all commits",
+          "command": "git log --oneline --decorate",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "display commit graph",
+          "command": "git log --oneline --graph",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "what branch am i on",
+          "command": "git branch --show-current",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show current branch",
+          "command": "git branch --show-current",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "list branches",
+          "command": "git branch",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "list all branches local and remote",
+          "command": "git branch -a",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "check repo status",
+          "command": "git status",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "git status quick",
+          "command": "git status -sb",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show last commit",
+          "command": "git log -1",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "who made last commit",
+          "command": "git log -1 --pretty=format:%an",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show commits by author john",
+          "command": "git log --author='john' --oneline",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "find commit with message fix",
+          "command": "git log --grep='fix' --oneline",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show diff of last commit",
+          "command": "git show",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show tags",
+          "command": "git tag",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show remote info",
+          "command": "git remote -v",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "how many commits are there",
+          "command": "git rev-list --count HEAD",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show commits from past week",
+          "command": "git log --since='1weekago' --oneline",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "stage all changes",
+          "command": "git add .",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "add all files",
+          "command": "git add .",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "commit these changes and write a message",
+          "command": "git commit -m 'updatechanges'",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "commit with message quick fix",
+          "command": "git commit -am 'quickfix'",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "push changes",
+          "command": "git push",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "pull latest",
+          "command": "git pull",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "create new branch feature-login",
+          "command": "git checkout -b feature-login",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "switch to develop branch",
+          "command": "git checkout develop",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "merge develop into current",
+          "command": "git merge develop",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "delete local branch old-feature",
+          "command": "git branch -d old-feature",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "rename branch to main",
+          "command": "git branch -M main",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "stash my changes",
+          "command": "git stash",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "apply last stash",
+          "command": "git stash pop",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "reset last commit softly",
+          "command": "git reset --soft HEAD~1",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "amend last commit",
+          "command": "git commit --amend",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "push to origin main",
+          "command": "git push origin main",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "pull from origin develop",
+          "command": "git pull origin develop",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "add specific file index.js",
+          "command": "git add index.js",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "rebase on main",
+          "command": "git rebase main",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "fetch all remotes",
+          "command": "git fetch --all",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "run this project",
+          "command": "npm run start",
+          "risky": false,
+          "tags": [
+            "dev",
+            "run"
+          ]
+        },
+        {
+          "input": "start the app",
+          "command": "npm run start",
+          "risky": false,
+          "tags": [
+            "dev",
+            "run"
+          ]
+        },
+        {
+          "input": "install deps",
+          "command": "npm install",
+          "risky": false,
+          "tags": [
+            "dev",
+            "install"
+          ]
+        },
+        {
+          "input": "run tests",
+          "command": "npm test",
+          "risky": false,
+          "tags": [
+            "dev",
+            "test"
+          ]
+        },
+        {
+          "input": "build project",
+          "command": "npm run build",
+          "risky": false,
+          "tags": [
+            "dev",
+            "build"
+          ]
+        },
+        {
+          "input": "format code",
+          "command": "npm run format",
+          "risky": false,
+          "tags": [
+            "dev",
+            "format"
+          ]
+        },
+        {
+          "input": "lint project",
+          "command": "npm run lint",
+          "risky": false,
+          "tags": [
+            "dev",
+            "lint"
+          ]
+        },
+        {
+          "input": "dev mode please",
+          "command": "npm run dev",
+          "risky": false,
+          "tags": [
+            "dev",
+            "run"
+          ]
+        },
+        {
+          "input": "install express",
+          "command": "npm install express",
+          "risky": false,
+          "tags": [
+            "dev",
+            "install"
+          ]
+        },
+        {
+          "input": "update packages",
+          "command": "npm update",
+          "risky": false,
+          "tags": [
+            "dev",
+            "install"
+          ]
+        },
+        {
+          "input": "wat branches do we have",
+          "command": "git branch",
+          "risky": false,
+          "tags": [
+            "git",
+            "branch"
+          ]
+        },
+        {
+          "input": "check status of my git repo",
+          "command": "git status",
+          "risky": false,
+          "tags": [
+            "git",
+            "status"
+          ]
+        },
+        {
+          "input": "list the last 5 commits",
+          "command": "git log -n 5",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "who wrote the code in main.js?",
+          "command": "git blame main.js",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "install all dependencies please",
+          "command": "npm install",
+          "risky": false,
+          "tags": [
+            "dev",
+            "install"
+          ]
+        },
+        {
+          "input": "start the test suite",
+          "command": "npm test",
+          "risky": false,
+          "tags": [
+            "dev",
+            "test"
+          ]
+        },
+        {
+          "input": "format the code for me",
+          "command": "npm run format",
+          "risky": false,
+          "tags": [
+            "dev",
+            "format"
+          ]
+        },
+        {
+          "input": "build the production assets",
+          "command": "npm run build",
+          "risky": false,
+          "tags": [
+            "dev",
+            "build"
+          ]
+        },
+        {
+          "input": "switch to a new branch called feat-ui",
+          "command": "git checkout -b feat-ui",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "pull latest code from the server",
+          "command": "git pull",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "show me history for just this file",
+          "command": "git log -- README.md",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "list remote urls",
+          "command": "git remote -v",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "wat did i change since last commit?",
+          "command": "git diff",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "see tags in this repo",
+          "command": "git tag",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show log as a graph",
+          "command": "git log --graph --oneline",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "add a new remote called upstream",
+          "command": "git remote add upstream",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "discard all my local changes",
+          "command": "git checkout .",
+          "risky": true,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "merge develop into main",
+          "command": "git merge develop",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "stash my work for later",
+          "command": "git stash",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "pop the last stash",
+          "command": "git stash pop",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "lint the whole project",
+          "command": "npm run lint",
+          "risky": false,
+          "tags": [
+            "dev",
+            "lint"
+          ]
+        },
+        {
+          "input": "run the app in dev mode",
+          "command": "npm run dev",
+          "risky": false,
+          "tags": [
+            "dev",
+            "run"
+          ]
+        },
+        {
+          "input": "install typescript",
+          "command": "npm install typescript",
+          "risky": false,
+          "tags": [
+            "dev",
+            "install"
+          ]
+        },
+        {
+          "input": "check for outdated packages",
+          "command": "npm outdated",
+          "risky": false,
+          "tags": [
+            "dev",
+            "check"
+          ]
+        },
+        {
+          "input": "compile the code",
+          "command": "npm run compile",
+          "risky": false,
+          "tags": [
+            "dev",
+            "build"
+          ]
+        },
+        {
+          "input": "show me my staged changes",
+          "command": "git diff --cached",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "git log for the last month",
+          "command": "git log --since='1 month ago'",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "list all branches including remote ones",
+          "command": "git branch -a",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show commit history of author bob",
+          "command": "git log --author='bob'",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "find commits with the word fix",
+          "command": "git log --grep='fix'",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "cherry pick that commit",
+          "command": "git cherry-pick abc1234",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "rename the current branch",
+          "command": "git branch -m new-name",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "reset branch to origin",
+          "command": "git reset --hard origin/main",
+          "risky": true,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "undo last commit but keep changes",
+          "command": "git reset --soft HEAD~1",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "fetch all updates",
+          "command": "git fetch --all",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "clean up node artifacts",
+          "command": "npm run clean",
+          "risky": false,
+          "tags": [
+            "dev",
+            "clean"
+          ]
+        },
+        {
+          "input": "start a local server on port 8080",
+          "command": "npx http-server -p 8080",
+          "risky": false,
+          "tags": [
+            "dev",
+            "run"
+          ]
+        },
+        {
+          "input": "audit packages for security",
+          "command": "npm audit",
+          "risky": false,
+          "tags": [
+            "dev",
+            "check"
+          ]
+        },
+        {
+          "input": "run coverage reports",
+          "command": "npm run coverage",
+          "risky": false,
+          "tags": [
+            "dev",
+            "test"
+          ]
+        },
+        {
+          "input": "update npm to latest",
+          "command": "npm install -g npm@latest",
+          "risky": false,
+          "tags": [
+            "dev",
+            "install"
+          ]
+        },
+        {
+          "input": "show commit history as a list",
+          "command": "git log --oneline",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "list tags alphabetically",
+          "command": "git tag -l",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show me the diff for index.html",
+          "command": "git diff index.html",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "who modified this line?",
+          "command": "git blame -L 10,10 file.txt",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "get summary of commits by user",
+          "command": "git shortlog -sn",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "revert the last commit",
+          "command": "git revert HEAD",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "amend the last commit with current changes",
+          "command": "git commit --amend",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "force push to origin",
+          "command": "git push -f origin main",
+          "risky": true,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "switch back to main branch",
+          "command": "git checkout main",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "delete a local branch called fix-bug",
+          "command": "git branch -d fix-bug",
+          "risky": true,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "check node version",
+          "command": "node -v",
+          "risky": false,
+          "tags": [
+            "dev",
+            "check"
+          ]
+        },
+        {
+          "input": "last 10 git tags",
+          "command": "git tag | tail -n 10",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show commit by hash",
+          "command": "git show abc1234",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "find who deleted line 5 in index.js",
+          "command": "git log -S 'deleted text'",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "show me files changed in last commit",
+          "command": "git show --name-only",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "compare main and dev branches",
+          "command": "git diff main..dev",
+          "risky": false,
+          "tags": [
+            "git",
+            "history"
+          ]
+        },
+        {
+          "input": "fetch from origin and rebase",
+          "command": "git pull --rebase",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        },
+        {
+          "input": "set user name for git",
+          "command": "git config user.name 'Name'",
+          "risky": false,
+          "tags": [
+            "git",
+            "write"
+          ]
+        }
   ]

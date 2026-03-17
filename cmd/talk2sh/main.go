@@ -9,8 +9,9 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/your-org/talk2sh/internal/app"
-	"github.com/your-org/talk2sh/internal/config"
+	"github.com/BegaDeveloper/talk2sh/internal/app"
+	"github.com/BegaDeveloper/talk2sh/internal/config"
+	"github.com/BegaDeveloper/talk2sh/internal/version"
 )
 
 func main() {
@@ -19,13 +20,20 @@ func main() {
 	var dryRun bool
 	var trainDataOnly bool
 	var generateModelfile string
+	var showVersion bool
 
 	flag.StringVar(&oneShot, "command", "", "Run one natural-language command and exit")
 	flag.BoolVar(&autoYes, "yes", false, "Skip confirmation prompts for risky commands")
 	flag.BoolVar(&dryRun, "dry-run", false, "Print generated shell command without executing it")
 	flag.BoolVar(&trainDataOnly, "print-training-summary", false, "Print training dataset summary and exit")
 	flag.StringVar(&generateModelfile, "generate-modelfile", "", "Generate an Ollama Modelfile at the provided path and exit")
+	flag.BoolVar(&showVersion, "version", false, "Print version information and exit")
 	flag.Parse()
+
+	if showVersion {
+		fmt.Println(version.String())
+		return
+	}
 
 	// Allow short natural-language one-shot usage without flags:
 	// talk2sh run this project

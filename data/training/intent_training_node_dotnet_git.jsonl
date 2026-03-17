@@ -1,0 +1,800 @@
+{"input": "now list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "quickly lint this node project in this project", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "quickly list branches in this project", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "now run dotnet project for me", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "can you create a new react app dashboard in this project", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "now create a new nest project backend for me", "command": "npx @nestjs/cli new backend", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "now commit these changes with message add tests for me", "command": "git add -A && git commit -m \"add tests\"", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly build this project in current folder", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "can you create a new vue app client please", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "quickly lint this node project in current folder", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "for this repo show staged changes for me", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo check node version", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "for this repo create file old.txt", "command": "touch old.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now create a new nest project portal in current folder", "command": "npx @nestjs/cli new portal", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "now install dependencies for this project", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "please check node version", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "can you create a new dotnet console project web in current folder", "command": "dotnet new console -n web", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "check dotnet sdk versions in current folder", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "can you show me all commits from this repo in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo build dotnet project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "now where am i for me", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "for this repo run dotnet project please", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "for this repo create file old.txt please", "command": "touch old.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now install dependencies for this project in this project", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "show staged changes in current folder", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "now delete folder logs for me", "command": "rm -rf logs", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for this repo where am i for me", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "restore dotnet dependencies please", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "please install dependencies for this project for me", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "please create a new next app web in this project", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "quickly list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please where am i in this project", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "for this repo show commit history", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly pull latest changes please", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "now install dependencies for this project in this project", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "can you show commit history", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly run dotnet project in current folder", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "now restore dotnet dependencies please", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "please check node version in this project", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "can you commit these changes with message refactor service in current folder", "command": "git add -A && git commit -m \"refactor service\"", "risky": false, "tags": ["git", "write"]}
+{"input": "please restore dotnet dependencies please", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "can you show me all commits from this repo in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo check node version in this project", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "now lint this node project in this project", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "check dotnet sdk versions", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "for this repo list files please", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "quickly pull latest changes in current folder", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "can you check dotnet sdk versions for me", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "quickly build dotnet project in this project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "now show git status in this project", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "for this repo run node app in dev mode for me", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "can you test dotnet project", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "now show staged changes", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "show me all commits from this repo for me", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo delete folder logs in this project", "command": "rm -rf logs", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "create angular app portal in current folder", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "please show git status in this project", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "now create a new vue app client please", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "run dotnet migrations update in this project", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "quickly run dotnet project in current folder", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "quickly show me all commits from this repo in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "now create a new react app dashboard please", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "now create folder logs", "command": "mkdir -p logs", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "can you where am i for me", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "please build this project please", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "show staged changes in current folder", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "now delete folder cache", "command": "rm -rf cache", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "please format this node project please", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "please test dotnet project", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "can you create new branch feature-auth in this project", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly run dotnet migrations update", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "quickly pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "lint this node project", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "now run dotnet migrations update please", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "now lint this node project please", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "create a new react app dashboard please", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "now where am i in this project", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "test dotnet project in this project", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "now build dotnet project in this project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "for this repo show me all commits from this repo in this project", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "delete file notes.txt", "command": "rm -f notes.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "now create a new nest project frontend please", "command": "npx @nestjs/cli new frontend", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "quickly list branches in current folder", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "show git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "test dotnet project in current folder", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "where am i in this project", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "for this repo create a new dotnet webbackend project backend for me", "command": "dotnet new webbackend -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "now run node app in dev mode", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "quickly push current branch in this project", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "list branches for me", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo run this project", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "create a new next app web for me", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "for this repo pull latest changes in this project", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "please commit these changes with message add tests", "command": "git add -A && git commit -m \"add tests\"", "risky": false, "tags": ["git", "write"]}
+{"input": "please delete folder coverage please", "command": "rm -rf coverage", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "please create a new nest project portal", "command": "npx @nestjs/cli new portal", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "now where am i in current folder", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "can you lint this node project please", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "please create a new next app web in current folder", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "can you format this node project", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "for this repo pull latest changes in current folder", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "run dotnet migrations update for me", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "now create a new dotnet console project api in this project", "command": "dotnet new console -n api", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "quickly list branches", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo list branches in current folder", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "now show me all commits from this repo please", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo create a new react app dashboard", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "can you install dependencies for this project in current folder", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "can you commit these changes with message initial commit", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "write"]}
+{"input": "now test this project in current folder", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "now pull latest changes in this project", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly create a new next app web in current folder", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "can you create file old.txt in current folder", "command": "touch old.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "create folder dist in this project", "command": "mkdir -p dist", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now list branches for me", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "please test this project please", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "please create a new react app dashboard in current folder", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "please push current branch please", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "now check node version for me", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "can you show git status for me", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "for this repo create a new nest project dashboard please", "command": "npx @nestjs/cli new dashboard", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "for this repo lint this node project in this project", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "create a new dotnet webbackend project backend for me", "command": "dotnet new webbackend -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "please delete file draft.md", "command": "rm -f draft.md", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "please run dotnet project please", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "run node app in dev mode", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "please install dependencies for this project for me", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "quickly create a new vue app client please", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "for this repo create a new nest project frontend in this project", "command": "npx @nestjs/cli new frontend", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "can you create file old.txt in this project", "command": "touch old.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "please create a new next app web please", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "now list branches please", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "now create file temp.txt please", "command": "touch temp.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "quickly create a new react app dashboard in current folder", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "quickly check dotnet sdk versions for me", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "quickly create a new dotnet console project api in this project", "command": "dotnet new console -n api", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "quickly check dotnet sdk versions", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "for this repo list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "quickly list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "check dotnet sdk versions please", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "can you pull latest changes in this project", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "please show me all commits from this repo in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo show git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "create new branch feature-auth in current folder", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "now check node version in current folder", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "now show git status for me", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "for this repo run dotnet project in this project", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "for this repo push current branch in this project", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "can you create angular app portal in this project", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "please show git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "quickly restore dotnet dependencies please", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "now restore dotnet dependencies in current folder", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "for this repo create a new dotnet webfrontend project frontend for me", "command": "dotnet new webfrontend -n frontend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "create a new react app dashboard in current folder", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "please format this node project for me", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "please push current branch in current folder", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "now create a new vue app client please", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "now create folder cache for me", "command": "mkdir -p cache", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "for this repo pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "run dotnet migrations update in this project", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "for this repo show git status in current folder", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "show staged changes", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo install dependencies for this project please", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "please run node app in dev mode", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "now build this project", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "for this repo test this project in current folder", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "for this repo build this project for me", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "for this repo run node app in dev mode for me", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "quickly test dotnet project in current folder", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "quickly run dotnet migrations update for me", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "now commit these changes with message update readme please", "command": "git add -A && git commit -m \"update readme\"", "risky": false, "tags": ["git", "write"]}
+{"input": "for this repo test this project in current folder", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "can you commit these changes with message initial commit in this project", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "write"]}
+{"input": "can you commit these changes with message fix parser", "command": "git add -A && git commit -m \"fix parser\"", "risky": false, "tags": ["git", "write"]}
+{"input": "build dotnet project in current folder", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "can you format this node project for me", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "quickly show me all commits from this repo in this project", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "format this node project", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "now list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "can you check dotnet sdk versions", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "please create a new dotnet console project backend in current folder", "command": "dotnet new console -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "delete file debug.log for me", "command": "rm -f debug.log", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "install dependencies for this project please", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "quickly create folder logs in current folder", "command": "mkdir -p logs", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "quickly show staged changes in this project", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo format this node project", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "now check dotnet sdk versions in this project", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "for this repo commit these changes with message refactor service in current folder", "command": "git add -A && git commit -m \"refactor service\"", "risky": false, "tags": ["git", "write"]}
+{"input": "please test this project in this project", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "please list files in this project", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "for this repo create a new dotnet webdashboard project dashboard please", "command": "dotnet new webdashboard -n dashboard", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "quickly delete file old.txt in this project", "command": "rm -f old.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "can you list files in current folder", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "for this repo where am i in this project", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "pull latest changes please", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "now show me all commits from this repo", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly show git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please where am i please", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "quickly list branches please", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "please create new branch feature-auth for me", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "can you create a new react app dashboard for me", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "create a new nest project frontend in current folder", "command": "npx @nestjs/cli new frontend", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "please create a new vue app client please", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "for this repo check node version in this project", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "now push current branch", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "test this project please", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "for this repo build dotnet project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "for this repo show commit history in this project", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "create file old.txt please", "command": "touch old.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "quickly create a new nest project backend in current folder", "command": "npx @nestjs/cli new backend", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "quickly create angular app portal in current folder", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "quickly list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "can you list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "can you create a new react app dashboard for me", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "create a new vue app client", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "now check node version for me", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "now create a new dotnet webapi project api please", "command": "dotnet new webapi -n api", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "please build dotnet project please", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "for this repo create a new react app dashboard please", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "now list branches for me", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "now create a new nest project web for me", "command": "npx @nestjs/cli new web", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "quickly create file debug.log in this project", "command": "touch debug.log", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "can you build this project please", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "quickly create a new dotnet webportal project portal for me", "command": "dotnet new webportal -n portal", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "show git status in current folder", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "for this repo where am i for me", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "quickly format this node project in current folder", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "can you create file draft.md in this project", "command": "touch draft.md", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "can you create angular app portal for me", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "now create new branch feature-auth in current folder", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "for this repo create angular app portal for me", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "list branches in current folder", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "can you check dotnet sdk versions", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "for this repo create a new dotnet webbackend project backend please", "command": "dotnet new webbackend -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "quickly run dotnet migrations update please", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "now create a new dotnet webportal project portal in current folder", "command": "dotnet new webportal -n portal", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "now format this node project for me", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "quickly test dotnet project for me", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "for this repo list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "can you list branches please", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "now create file draft.md in this project", "command": "touch draft.md", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "please push current branch please", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly build dotnet project for me", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "please run dotnet project for me", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "can you where am i in this project", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "quickly install dependencies for this project for me", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "check dotnet sdk versions please", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "create file draft.md for me", "command": "touch draft.md", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now install dependencies for this project please", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "now create a new next app web in current folder", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "can you run dotnet project please", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "quickly where am i in this project", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "please lint this node project please", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "test dotnet project in current folder", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "quickly list files please", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "delete folder tmp for me", "command": "rm -rf tmp", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for this repo create a new vue app client for me", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "can you commit these changes with message initial commit for me", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly delete file debug.log for me", "command": "rm -f debug.log", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "now build dotnet project please", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "for this repo delete file draft.md in this project", "command": "rm -f draft.md", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "can you create file temp.txt for me", "command": "touch temp.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now push current branch in this project", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "can you show commit history", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly delete folder coverage", "command": "rm -rf coverage", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for this repo delete file draft.md for me", "command": "rm -f draft.md", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "please install dependencies for this project in this project", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "push current branch in current folder", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "create a new react app dashboard", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "can you run dotnet project in this project", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "quickly create new branch feature-auth please", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly check dotnet sdk versions in current folder", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "quickly create a new next app web in this project", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "for this repo build dotnet project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "please run this project", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "please show commit history in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly create a new dotnet webbackend project backend for me", "command": "dotnet new webbackend -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "for this repo create folder cache please", "command": "mkdir -p cache", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "please where am i for me", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "please run this project in this project", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "quickly list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "can you create a new next app web in this project", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "quickly test dotnet project in current folder", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "can you where am i for me", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "for this repo build dotnet project for me", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "check node version please", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "quickly build dotnet project in current folder", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "for this repo create a new vue app client", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "now push current branch", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "please create angular app portal for me", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "please test this project please", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "now push current branch please", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "show git status please", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please where am i please", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "now check dotnet sdk versions for me", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "please run dotnet migrations update in this project", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "check dotnet sdk versions", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "now create a new nest project portal in this project", "command": "npx @nestjs/cli new portal", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "now create a new next app web", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "now create folder build in current folder", "command": "mkdir -p build", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now list branches please", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo create new branch feature-auth in this project", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "now push current branch for me", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "now run this project", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "quickly run dotnet project please", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "now show me all commits from this repo in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "can you build this project please", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "quickly build dotnet project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "quickly run node app in dev mode please", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "quickly pull latest changes in this project", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "delete folder tmp", "command": "rm -rf tmp", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "please create angular app portal", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "can you test dotnet project", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "now build dotnet project please", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "for this repo restore dotnet dependencies please", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "quickly test dotnet project in this project", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "for this repo run dotnet project", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "can you create a new dotnet webdashboard project dashboard in this project", "command": "dotnet new webdashboard -n dashboard", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "for this repo build this project in current folder", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "quickly commit these changes with message add tests", "command": "git add -A && git commit -m \"add tests\"", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly restore dotnet dependencies", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "now create a new nest project dashboard in this project", "command": "npx @nestjs/cli new dashboard", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "quickly create a new dotnet webfrontend project frontend", "command": "dotnet new webfrontend -n frontend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "please show git status in current folder", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please check node version", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "please create a new vue app client in current folder", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "quickly restore dotnet dependencies for me", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "please show me all commits from this repo please", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo create new branch feature-auth in this project", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "create angular app portal please", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "create a new react app dashboard in this project", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "show staged changes in current folder", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly commit these changes with message initial commit in current folder", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "write"]}
+{"input": "can you run this project", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "for this repo show git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please show git status in this project", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "now check dotnet sdk versions in current folder", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "for this repo restore dotnet dependencies for me", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "please check dotnet sdk versions in this project", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "please test this project in current folder", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "quickly run node app in dev mode in this project", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "build dotnet project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "now list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please test this project please", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "quickly show git status in current folder", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "for this repo show commit history", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "now build dotnet project in this project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "can you pull latest changes in current folder", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "can you run dotnet migrations update please", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "now test dotnet project for me", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "quickly run node app in dev mode for me", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "quickly run dotnet project please", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "please show me all commits from this repo for me", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "can you list files in this project", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please create a new nest project backend please", "command": "npx @nestjs/cli new backend", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "quickly where am i please", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "please commit these changes with message update readme for me", "command": "git add -A && git commit -m \"update readme\"", "risky": false, "tags": ["git", "write"]}
+{"input": "please build dotnet project in this project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "can you run dotnet project", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "please pull latest changes in this project", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "can you lint this node project", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "run this project in current folder", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "quickly create new branch feature-auth in this project", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly create angular app portal please", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "for this repo format this node project for me", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "now create angular app portal in current folder", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "now check dotnet sdk versions for me", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "for this repo create a new dotnet console project portal for me", "command": "dotnet new console -n portal", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "quickly show commit history", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo create a new dotnet webfrontend project frontend for me", "command": "dotnet new webfrontend -n frontend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "can you create folder tmp in current folder", "command": "mkdir -p tmp", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "for this repo create angular app portal please", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "please show git status please", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "where am i please", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "please create a new react app dashboard for me", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "can you show me all commits from this repo in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "please show commit history in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly run dotnet project", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "now run dotnet migrations update for me", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "can you restore dotnet dependencies", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "please show commit history", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly format this node project for me", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "please run node app in dev mode for me", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "now create a new dotnet console project web", "command": "dotnet new console -n web", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please install dependencies for this project in this project", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "now create a new react app dashboard in current folder", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "for this repo commit these changes with message initial commit in this project", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "write"]}
+{"input": "can you create angular app portal", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "now format this node project", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "quickly test dotnet project please", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "run dotnet project in this project", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "for this repo create a new dotnet console project web in current folder", "command": "dotnet new console -n web", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "now create file notes.txt in this project", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "quickly create a new dotnet webbackend project backend", "command": "dotnet new webbackend -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "can you delete file notes.txt in current folder", "command": "rm -f notes.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for this repo format this node project please", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "quickly show commit history for me", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly build this project", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "can you run dotnet migrations update", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "please create a new react app dashboard", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "quickly pull latest changes in current folder", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly create a new next app web in current folder", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "please create folder coverage in this project", "command": "mkdir -p coverage", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "can you create a new react app dashboard in current folder", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "please commit these changes with message update readme in this project", "command": "git add -A && git commit -m \"update readme\"", "risky": false, "tags": ["git", "write"]}
+{"input": "now build dotnet project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "can you test this project", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "format this node project for me", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "please create angular app portal", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "can you run this project in current folder", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "now create a new dotnet console project dashboard in current folder", "command": "dotnet new console -n dashboard", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "please list files please", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please format this node project", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "please create a new react app dashboard please", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "for this repo create a new react app dashboard in current folder", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "please delete folder build please", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "can you lint this node project", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "can you show git status please", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please check node version for me", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "for this repo run this project please", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "please list branches for me", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "please show git status in current folder", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "for this repo push current branch in this project", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "commit these changes with message initial commit for me", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "write"]}
+{"input": "now create a new dotnet console project backend", "command": "dotnet new console -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "now create angular app portal in this project", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "now push current branch for me", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "please check dotnet sdk versions", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "build this project in this project", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "check node version", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "for this repo install dependencies for this project for me", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "for this repo run dotnet project in this project", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "now create a new dotnet webweb project web", "command": "dotnet new webweb -n web", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "please build this project please", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "list branches", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "create new branch feature-auth in this project", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly run this project for me", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "now show me all commits from this repo in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo restore dotnet dependencies please", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "for this repo lint this node project in this project", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "test this project in this project", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "quickly lint this node project for me", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "now lint this node project please", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "quickly create a new vue app client in current folder", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "quickly create a new next app web please", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "for this repo restore dotnet dependencies in current folder", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "please list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "can you where am i in this project", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "now run this project please", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "please create a new dotnet console project backend for me", "command": "dotnet new console -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "quickly create a new vue app client for me", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "for this repo run this project", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "test this project for me", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "can you create a new dotnet console project dashboard in this project", "command": "dotnet new console -n dashboard", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "now show me all commits from this repo in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please run dotnet migrations update in current folder", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "now where am i please", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "run node app in dev mode", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "now create a new vue app client for me", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "where am i for me", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "now delete folder coverage for me", "command": "rm -rf coverage", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for this repo show staged changes for me", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "test dotnet project in current folder", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "now list files in this project", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "now delete folder logs for me", "command": "rm -rf logs", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "install dependencies for this project for me", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "can you where am i in this project", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "now create angular app portal for me", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "for this repo list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please list files please", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "can you where am i in current folder", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "now check node version please", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "can you build dotnet project for me", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "can you run node app in dev mode", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "can you show git status please", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "quickly test this project in current folder", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "for this repo create a new dotnet console project web in this project", "command": "dotnet new console -n web", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "for this repo lint this node project for me", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "create a new dotnet webbackend project backend please", "command": "dotnet new webbackend -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "quickly run this project for me", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "now test this project please", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "now show git status please", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please create new branch feature-auth for me", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "now run this project", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "for this repo show staged changes in this project", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly check dotnet sdk versions", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "please create a new vue app client", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "can you show git status in this project", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "delete file draft.md in current folder", "command": "rm -f draft.md", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "can you create a new dotnet webdashboard project dashboard", "command": "dotnet new webdashboard -n dashboard", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "please lint this node project", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "quickly where am i for me", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "quickly where am i for me", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "delete file draft.md for me", "command": "rm -f draft.md", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "list branches in current folder", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "please delete file old.txt", "command": "rm -f old.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "please create a new react app dashboard in this project", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "show staged changes", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo show git status please", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "quickly create angular app portal in current folder", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "list files in this project", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "now create a new next app web in this project", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "quickly create a new dotnet webfrontend project frontend", "command": "dotnet new webfrontend -n frontend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "now run dotnet project in this project", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "quickly check dotnet sdk versions in this project", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "please push current branch please", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "can you create new branch feature-auth for me", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "quickly test dotnet project", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "can you format this node project in current folder", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "now create a new nest project dashboard in this project", "command": "npx @nestjs/cli new dashboard", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "quickly show commit history in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "please lint this node project", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "please create a new react app dashboard in this project", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "please create a new next app web", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "quickly show staged changes", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "now delete file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "can you create a new react app dashboard in this project", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "please test this project for me", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "create angular app portal for me", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "quickly show git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "build dotnet project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "now check node version please", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "now create file draft.md in this project", "command": "touch draft.md", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "commit these changes with message fix parser", "command": "git add -A && git commit -m \"fix parser\"", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly run node app in dev mode please", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "quickly delete folder dist in current folder", "command": "rm -rf dist", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "format this node project in this project", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "for this repo delete folder coverage in this project", "command": "rm -rf coverage", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for this repo show staged changes in current folder", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly build this project in this project", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "quickly pull latest changes in current folder", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "now create a new nest project backend for me", "command": "npx @nestjs/cli new backend", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "now create a new vue app client in this project", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "now create a new next app web", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "quickly create a new vue app client for me", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "for this repo restore dotnet dependencies for me", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "quickly create a new react app dashboard", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "can you delete file draft.md", "command": "rm -f draft.md", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "now show staged changes for me", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "where am i in this project", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "please install dependencies for this project please", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "can you test this project for me", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "for this repo install dependencies for this project", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "now commit these changes with message fix parser please", "command": "git add -A && git commit -m \"fix parser\"", "risky": false, "tags": ["git", "write"]}
+{"input": "build dotnet project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "create file old.txt in this project", "command": "touch old.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now create folder coverage", "command": "mkdir -p coverage", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "please pull latest changes", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "can you show me all commits from this repo", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "can you create a new vue app client please", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "please show me all commits from this repo please", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo check dotnet sdk versions please", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "now create folder tmp for me", "command": "mkdir -p tmp", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "quickly list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "can you pull latest changes in current folder", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "for this repo create a new vue app client for me", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "can you run this project in this project", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "now run node app in dev mode in current folder", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "quickly show me all commits from this repo in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "now show git status in current folder", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "quickly create a new dotnet console project backend in current folder", "command": "dotnet new console -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "quickly test this project", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "please install dependencies for this project in current folder", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "quickly list files in current folder", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "now build this project please", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "please check dotnet sdk versions in current folder", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "quickly check dotnet sdk versions in current folder", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "test dotnet project please", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "create a new vue app client please", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "can you create a new dotnet console project dashboard for me", "command": "dotnet new console -n dashboard", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "now create angular app portal in this project", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "for this repo pull latest changes in current folder", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "can you delete folder logs", "command": "rm -rf logs", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "please restore dotnet dependencies for me", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "create a new react app dashboard in this project", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "run this project in this project", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "can you create a new nest project portal in this project", "command": "npx @nestjs/cli new portal", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "now show commit history in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "now create new branch feature-auth", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly delete file temp.txt in this project", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "can you create new branch feature-auth for me", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "please create file notes.txt please", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "for this repo show git status", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "install dependencies for this project in this project", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "now show git status in this project", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please pull latest changes for me", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "run node app in dev mode in this project", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "for this repo create file draft.md for me", "command": "touch draft.md", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "please create new branch feature-auth in this project", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "now run this project", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "quickly lint this node project in current folder", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "for this repo build this project in this project", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "now create a new nest project api in current folder", "command": "npx @nestjs/cli new api", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "test dotnet project in this project", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "can you commit these changes with message add tests please", "command": "git add -A && git commit -m \"add tests\"", "risky": false, "tags": ["git", "write"]}
+{"input": "please check node version", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "test dotnet project in this project", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "please commit these changes with message initial commit in current folder", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly delete folder dist for me", "command": "rm -rf dist", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "create a new next app web for me", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "create a new next app web please", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "please run dotnet migrations update in current folder", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "create a new dotnet console project web", "command": "dotnet new console -n web", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "now push current branch", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "now install dependencies for this project", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "now show staged changes", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly where am i in current folder", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "for this repo where am i in this project", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "for this repo check node version please", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "now create a new next app web in this project", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "quickly create a new react app dashboard please", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "can you run dotnet project for me", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "quickly create a new vue app client in current folder", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "please build dotnet project in current folder", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "can you check node version please", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "pull latest changes please", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "can you create a new vue app client in current folder", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "now where am i", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "for this repo format this node project for me", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "now create new branch feature-auth for me", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "create a new nest project api", "command": "npx @nestjs/cli new api", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "for this repo show git status in this project", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "now run this project please", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "for this repo commit these changes with message update readme", "command": "git add -A && git commit -m \"update readme\"", "risky": false, "tags": ["git", "write"]}
+{"input": "create new branch feature-auth", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "now show staged changes for me", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo format this node project please", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "create angular app portal please", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "for this repo test this project please", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "please show me all commits from this repo in current folder", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "create a new next app web for me", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "now create a new dotnet webfrontend project frontend in current folder", "command": "dotnet new webfrontend -n frontend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "check dotnet sdk versions in current folder", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "for this repo format this node project", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "please create a new dotnet webbackend project backend please", "command": "dotnet new webbackend -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "can you create a new nest project web in current folder", "command": "npx @nestjs/cli new web", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "can you create a new next app web in this project", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "can you delete folder logs please", "command": "rm -rf logs", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "create file temp.txt", "command": "touch temp.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "please create a new vue app client in current folder", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "list branches in this project", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "delete folder build for me", "command": "rm -rf build", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "create new branch feature-auth please", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly where am i please", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "quickly restore dotnet dependencies for me", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "create a new vue app client for me", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "quickly install dependencies for this project in current folder", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "can you create a new dotnet console project backend in current folder", "command": "dotnet new console -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "restore dotnet dependencies", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "now delete file temp.txt", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "quickly where am i for me", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "test dotnet project for me", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "for this repo create a new next app web in this project", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "create angular app portal", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "please create a new dotnet console project web for me", "command": "dotnet new console -n web", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "for this repo create a new dotnet console project web in this project", "command": "dotnet new console -n web", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "for this repo build dotnet project in this project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "run dotnet migrations update in this project", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "can you create a new dotnet console project backend for me", "command": "dotnet new console -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "quickly run dotnet project please", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "for this repo create angular app portal", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "quickly format this node project", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "for this repo build this project in this project", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "now pull latest changes please", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "for this repo test this project in current folder", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "for this repo push current branch for me", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "now commit these changes with message update readme for me", "command": "git add -A && git commit -m \"update readme\"", "risky": false, "tags": ["git", "write"]}
+{"input": "can you run this project for me", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "now push current branch please", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "for this repo create a new vue app client in this project", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "please create a new next app web in current folder", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "for this repo show git status please", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "for this repo install dependencies for this project", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "now install dependencies for this project please", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "for this repo lint this node project in current folder", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "for this repo where am i in this project", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "for this repo create angular app portal for me", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "can you build dotnet project for me", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "run node app in dev mode for me", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "now create folder dist please", "command": "mkdir -p dist", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "can you check node version", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "now pull latest changes in this project", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "for this repo restore dotnet dependencies please", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "for this repo test this project in this project", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "now delete folder coverage", "command": "rm -rf coverage", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "can you create a new dotnet webbackend project backend for me", "command": "dotnet new webbackend -n backend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "now create a new dotnet webapi project api", "command": "dotnet new webapi -n api", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "for this repo test dotnet project in this project", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "run this project please", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "now pull latest changes in current folder", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "please create a new nest project api for me", "command": "npx @nestjs/cli new api", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "can you test this project please", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "can you create a new dotnet webdashboard project dashboard in this project", "command": "dotnet new webdashboard -n dashboard", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "can you build dotnet project", "command": "dotnet build", "risky": false, "tags": ["dotnet", "build"]}
+{"input": "list branches in current folder", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly list branches for me", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "now test this project for me", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "please create a new react app dashboard in this project", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "quickly create a new nest project api", "command": "npx @nestjs/cli new api", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "now create a new dotnet console project api please", "command": "dotnet new console -n api", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "check dotnet sdk versions for me", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "create new branch feature-auth for me", "command": "git checkout -b feature-auth", "risky": false, "tags": ["git", "write"]}
+{"input": "can you create a new dotnet console project web in current folder", "command": "dotnet new console -n web", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "quickly where am i in current folder", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "quickly show me all commits from this repo in this project", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "run this project for me", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "can you check dotnet sdk versions in this project", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "now show me all commits from this repo in this project", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "now list files please", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "can you create a new vue app client please", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "quickly delete file temp.txt in this project", "command": "rm -f temp.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "for this repo test dotnet project", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "quickly show staged changes", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo show git status for me", "command": "git status", "risky": false, "tags": ["git", "status"]}
+{"input": "please restore dotnet dependencies please", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "can you show staged changes for me", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "please show staged changes in this project", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "now create file notes.txt", "command": "touch notes.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "for this repo run dotnet project in this project", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "please lint this node project", "command": "npm run lint", "risky": false, "tags": ["node", "lint"]}
+{"input": "now restore dotnet dependencies", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "can you show staged changes for me", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "pull latest changes in current folder", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "now create folder logs in this project", "command": "mkdir -p logs", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "push current branch in current folder", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "create a new dotnet console project web in current folder", "command": "dotnet new console -n web", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "build this project in this project", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "can you show staged changes for me", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "now list files for me", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "now show commit history for me", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly show staged changes in this project", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "please run this project for me", "command": "npm run start", "risky": false, "tags": ["node", "run"]}
+{"input": "can you create folder build in this project", "command": "mkdir -p build", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "can you run node app in dev mode please", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "please show commit history please", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "please list files", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "can you pull latest changes please", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "quickly create a new react app dashboard", "command": "npx create-react-app dashboard", "risky": false, "tags": ["node", "scaffold", "react"]}
+{"input": "quickly list branches for me", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "now format this node project", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "please create a new dotnet webfrontend project frontend", "command": "dotnet new webfrontend -n frontend", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "can you restore dotnet dependencies in current folder", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "now show commit history for me", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "quickly list files in current folder", "command": "ls -la", "risky": false, "tags": ["filesystem", "list"]}
+{"input": "please install dependencies for this project in current folder", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "can you commit these changes with message initial commit for me", "command": "git add -A && git commit -m \"initial commit\"", "risky": false, "tags": ["git", "write"]}
+{"input": "can you run dotnet migrations update", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "can you pull latest changes for me", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "create a new nest project dashboard please", "command": "npx @nestjs/cli new dashboard", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "please create a new next app web in current folder", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "please create a new nest project api", "command": "npx @nestjs/cli new api", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "quickly run dotnet migrations update", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "quickly show staged changes please", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "can you install dependencies for this project please", "command": "npm install", "risky": false, "tags": ["node", "install"]}
+{"input": "for this repo run node app in dev mode", "command": "npm run dev", "risky": false, "tags": ["node", "run"]}
+{"input": "quickly list branches for me", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "create angular app portal", "command": "npx @angular/cli new portal", "risky": false, "tags": ["node", "scaffold", "angular"]}
+{"input": "can you list branches", "command": "git branch -a", "risky": false, "tags": ["git", "history"]}
+{"input": "can you show staged changes please", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "for this repo run dotnet migrations update in this project", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "please where am i for me", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "quickly where am i in current folder", "command": "pwd", "risky": false, "tags": ["filesystem", "navigation"]}
+{"input": "for this repo check dotnet sdk versions in current folder", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "quickly create a new nest project backend in this project", "command": "npx @nestjs/cli new backend", "risky": false, "tags": ["node", "scaffold", "nest"]}
+{"input": "create a new dotnet console project dashboard for me", "command": "dotnet new console -n dashboard", "risky": false, "tags": ["dotnet", "scaffold"]}
+{"input": "now test dotnet project in current folder", "command": "dotnet test", "risky": false, "tags": ["dotnet", "test"]}
+{"input": "now check dotnet sdk versions", "command": "dotnet --list-sdks", "risky": false, "tags": ["dotnet", "info"]}
+{"input": "please run dotnet migrations update in current folder", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "please show me all commits from this repo for me", "command": "git log --oneline --decorate --graph --all", "risky": false, "tags": ["git", "history"]}
+{"input": "can you create a new next app web in this project", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "please run dotnet project in this project", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "can you create a new next app web", "command": "npx create-next-app@latest web", "risky": false, "tags": ["node", "scaffold", "nextjs"]}
+{"input": "now restore dotnet dependencies for me", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "quickly create folder tmp for me", "command": "mkdir -p tmp", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "please delete folder cache for me", "command": "rm -rf cache", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "now format this node project", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "now create folder logs please", "command": "mkdir -p logs", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "quickly check node version in this project", "command": "node -v", "risky": false, "tags": ["node", "info"]}
+{"input": "now create a new vue app client", "command": "npm create vue@latest client", "risky": false, "tags": ["node", "scaffold", "vue"]}
+{"input": "please test this project in this project", "command": "npm test", "risky": false, "tags": ["node", "test"]}
+{"input": "now build this project", "command": "npm run build", "risky": false, "tags": ["node", "build"]}
+{"input": "run dotnet project in this project", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "pull latest changes please", "command": "git pull --rebase", "risky": false, "tags": ["git", "write"]}
+{"input": "please format this node project please", "command": "npm run format", "risky": false, "tags": ["node", "format"]}
+{"input": "can you create folder dist", "command": "mkdir -p dist", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "quickly show staged changes", "command": "git diff --cached", "risky": false, "tags": ["git", "history"]}
+{"input": "delete file old.txt please", "command": "rm -f old.txt", "risky": true, "tags": ["filesystem", "delete"]}
+{"input": "run dotnet migrations update for me", "command": "dotnet ef database update", "risky": true, "tags": ["dotnet", "database"]}
+{"input": "please create file temp.txt in this project", "command": "touch temp.txt", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "now push current branch", "command": "git push", "risky": false, "tags": ["git", "write"]}
+{"input": "for this repo run dotnet project for me", "command": "dotnet run", "risky": false, "tags": ["dotnet", "run"]}
+{"input": "now restore dotnet dependencies in this project", "command": "dotnet restore", "risky": false, "tags": ["dotnet", "install"]}
+{"input": "please create folder dist in current folder", "command": "mkdir -p dist", "risky": false, "tags": ["filesystem", "create"]}
+{"input": "check node version please", "command": "node -v", "risky": false, "tags": ["node", "info"]}

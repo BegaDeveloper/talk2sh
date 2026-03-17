@@ -1,3 +1,5 @@
+version: 2
+
 project_name: talk2sh
 
 before:
@@ -11,6 +13,11 @@ builds:
     binary: talk2sh
     env:
       - CGO_ENABLED=0
+    ldflags:
+      - -s -w
+      - -X github.com/BegaDeveloper/talk2sh/internal/version.Version={{.Version}}
+      - -X github.com/BegaDeveloper/talk2sh/internal/version.Commit={{.ShortCommit}}
+      - -X github.com/BegaDeveloper/talk2sh/internal/version.Date={{.Date}}
     goos:
       - linux
       - darwin
@@ -33,7 +40,16 @@ archives:
 checksum:
   name_template: "checksums.txt"
 
+changelog:
+  sort: asc
+  filters:
+    exclude:
+      - "^docs:"
+      - "^test:"
+      - "^ci:"
+
 release:
   github:
-    owner: your-org
+    owner: BegaDeveloper
     name: talk2sh
+  name_template: "v{{.Version}}"

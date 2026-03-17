@@ -4,7 +4,10 @@ import (
 	"bytes"
 	"context"
 	"fmt"
+	"io"
+	"os"
 	"os/exec"
+	"runtime"
 )
 
 type Result struct {
@@ -20,12 +23,13 @@ func NewExecutor() *Executor {
 }
 
 func (executor *Executor) Execute(ctx context.Context, command string) (Result, error) {
-	cmd := exec.CommandContext(ctx, "/bin/zsh", "-lc", command)
+	shell, shellFlag := shellCommand()
+	cmd := exec.CommandContext(ctx, shell, shellFlag, command)
 
 	var stdoutBuffer bytes.Buffer
 	var stderrBuffer bytes.Buffer
-	cmd.Stdout = &stdoutBuffer
-	cmd.Stderr = &stderrBuffer
+	cmd.Stdout = io.MultiWriter(os.Stdout, &stdoutBuffer)
+	cmd.Stderr = io.MultiWriter(os.Stderr, &stderrBuffer)
 
 	err := cmd.Run()
 	result := Result{
@@ -41,4 +45,17 @@ func (executor *Executor) Execute(ctx context.Context, command string) (Result, 
 		return result, nil
 	}
 	return result, fmt.Errorf("failed to execute command: %w", err)
+}
+
+func shellCommand() (string, string) {
+	if runtime.GOOS == "windows" {
+		return "cmd", "/C"
+	}
+	// Prefer zsh on macOS, fall back to sh.
+	if runtime.GOOS == "darwin" {
+		if _, err := exec.LookPath("zsh"); err == nil {
+			return "zsh", "-lc"
+		}
+	}
+	return "sh", "-c"
 }

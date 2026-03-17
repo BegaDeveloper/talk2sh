@@ -10,11 +10,15 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/your-org/talk2sh/internal/domain"
+	"github.com/BegaDeveloper/talk2sh/internal/domain"
 )
 
 type TrainingStore struct {
 	examples []domain.TrainingExample
+}
+
+func NewEmptyTrainingStore() *TrainingStore {
+	return &TrainingStore{examples: nil}
 }
 
 func NewTrainingStore(filePath string) (*TrainingStore, error) {
@@ -130,7 +134,80 @@ func overlapScore(left map[string]struct{}, right map[string]struct{}) int {
 	for key := range left {
 		if _, exists := right[key]; exists {
 			score++
+			continue
+		}
+		for rightKey := range right {
+			if tokensSimilar(key, rightKey) {
+				score++
+				break
+			}
 		}
 	}
 	return score
+}
+
+func tokensSimilar(left string, right string) bool {
+	if left == right {
+		return true
+	}
+	leftLength := len(left)
+	rightLength := len(right)
+	if leftLength == 0 || rightLength == 0 {
+		return false
+	}
+	lengthDelta := leftLength - rightLength
+	if lengthDelta < 0 {
+		lengthDelta = -lengthDelta
+	}
+	if lengthDelta > 2 {
+		return false
+	}
+	maxDistance := 1
+	if leftLength >= 7 && rightLength >= 7 {
+		maxDistance = 2
+	}
+	return levenshteinDistance(left, right) <= maxDistance
+}
+
+func levenshteinDistance(left string, right string) int {
+	if left == right {
+		return 0
+	}
+	if len(left) == 0 {
+		return len(right)
+	}
+	if len(right) == 0 {
+		return len(left)
+	}
+
+	previous := make([]int, len(right)+1)
+	current := make([]int, len(right)+1)
+	for index := 0; index <= len(right); index++ {
+		previous[index] = index
+	}
+	for leftIndex := 1; leftIndex <= len(left); leftIndex++ {
+		current[0] = leftIndex
+		for rightIndex := 1; rightIndex <= len(right); rightIndex++ {
+			cost := 0
+			if left[leftIndex-1] != right[rightIndex-1] {
+				cost = 1
+			}
+			deletion := previous[rightIndex] + 1
+			insertion := current[rightIndex-1] + 1
+			substitution := previous[rightIndex-1] + cost
+			current[rightIndex] = minInt(deletion, insertion, substitution)
+		}
+		copy(previous, current)
+	}
+	return previous[len(right)]
+}
+
+func minInt(first int, second int, third int) int {
+	if first <= second && first <= third {
+		return first
+	}
+	if second <= first && second <= third {
+		return second
+	}
+	return third
 }

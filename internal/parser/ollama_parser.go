@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/your-org/talk2sh/internal/domain"
-	"github.com/your-org/talk2sh/internal/safety"
+	"github.com/BegaDeveloper/talk2sh/internal/domain"
+	"github.com/BegaDeveloper/talk2sh/internal/safety"
 )
 
 type OllamaParser struct {
@@ -19,16 +19,20 @@ type OllamaParser struct {
 	model            string
 	httpClient       *http.Client
 	trainingStore    *TrainingStore
+	commandCatalog   *TrainingStore
 	maxPromptExample int
+	maxCatalogItems  int
 }
 
-func NewOllamaParser(baseURL string, model string, timeoutSeconds int, trainingStore *TrainingStore, maxPromptExample int) *OllamaParser {
+func NewOllamaParser(baseURL string, model string, timeoutSeconds int, trainingStore *TrainingStore, commandCatalog *TrainingStore, maxPromptExample int, maxCatalogItems int) *OllamaParser {
 	return &OllamaParser{
 		baseURL:          strings.TrimSuffix(baseURL, "/"),
 		model:            model,
 		httpClient:       &http.Client{Timeout: time.Duration(timeoutSeconds) * time.Second},
 		trainingStore:    trainingStore,
+		commandCatalog:   commandCatalog,
 		maxPromptExample: maxPromptExample,
+		maxCatalogItems:  maxCatalogItems,
 	}
 }
 
@@ -124,6 +128,19 @@ func (ollamaParser *OllamaParser) buildPrompt(input string) string {
 		exampleBlock = builder.String()
 	}
 
+	catalogBlock := ""
+	if ollamaParser.commandCatalog != nil {
+		catalogMatches := ollamaParser.commandCatalog.TopMatches(input, ollamaParser.maxCatalogItems)
+		if len(catalogMatches) > 0 {
+			builder := strings.Builder{}
+			builder.WriteString("Reference command catalog (prefer these when relevant):\n")
+			for _, match := range catalogMatches {
+				builder.WriteString(fmt.Sprintf("- command: %s (tags: %s)\n", match.Command, strings.Join(match.Tags, ",")))
+			}
+			catalogBlock = builder.String()
+		}
+	}
+
 	return fmt.Sprintf(`You are a strict natural language to shell command translator.
 Rules:
 1) Return only a JSON object with fields command, reason, confidence, risky.
@@ -132,7 +149,10 @@ Rules:
 4) If unsure, return command as empty string and reason explain uncertainty.
 5) Mark risky true if command deletes files/directories or can damage system.
 6) Never include markdown or extra text.
+7) Prefer creating files/folders before git add operations when user asks to create/add files.
+8) Treat minor typos, word-order changes, and slang as equivalent intent (example: "teh node modules", "delete modules node", "pls run app").
 
 %s
-User input: %s`, exampleBlock, input)
+%s
+User input: %s`, exampleBlock, catalogBlock, input)
 }

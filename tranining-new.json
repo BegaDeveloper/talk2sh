@@ -1,0 +1,5573 @@
+[
+    {
+      "input": "initialize a new npm project",
+      "command": "npm init -y",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "install all project dependencies",
+      "command": "npm install",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "add typescript as a dev dependency",
+      "command": "npm install -D typescript",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "force delete the node_modules folder",
+      "command": "rm -rf node_modules",
+      "risky": true,
+      "tags": [
+        "nodejs",
+        "fs"
+      ]
+    },
+    {
+      "input": "start the development server",
+      "command": "npm run dev",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "run this project",
+      "command": "npm run start",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "build the production bundle",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "run unit tests with coverage",
+      "command": "npm test -- --coverage",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "create a new react app with vite",
+      "command": "npm create vite@latest my-app -- --template react",
+      "risky": false,
+      "tags": [
+        "react",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate a new angular component called header",
+      "command": "ng generate component header",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "scaffold a new nestjs controller",
+      "command": "nest generate controller auth",
+      "risky": false,
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "lint the entire codebase",
+      "command": "npm run lint",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "fix all linting errors automatically",
+      "command": "npm run lint -- --fix",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "format files with prettier",
+      "command": "npx prettier --write .",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "create a new nextjs project",
+      "command": "npx create-next-app@latest",
+      "risky": false,
+      "tags": [
+        "nextjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "create a new dotnet web api",
+      "command": "dotnet new webapi",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "run the current dotnet project",
+      "command": "dotnet run",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "build the dotnet solution",
+      "command": "dotnet build",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "restore dotnet dependencies",
+      "command": "dotnet restore",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "list all installed dotnet sdks",
+      "command": "dotnet --list-sdks",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "add a new migration for entity framework",
+      "command": "dotnet ef migrations add InitialCreate",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "update the database using ef core",
+      "command": "dotnet ef database update",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "run dotnet unit tests",
+      "command": "dotnet test",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "publish the dotnet app to a folder",
+      "command": "dotnet publish -c Release -o ./publish",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new dotnet console app",
+      "command": "dotnet new console",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "show me all commits from this repo",
+      "command": "git log --oneline --decorate --graph --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "show commit history",
+      "command": "git log --oneline --decorate --graph --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "commit these changes and write a message",
+      "command": "git add -A && git commit -m 'initialcommit'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "check the current git status",
+      "command": "git status",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "create a new branch named feature-login",
+      "command": "git checkout -b feature-login",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "switch back to the main branch",
+      "command": "git checkout main",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "pull latest changes from origin main",
+      "command": "git pull origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "push current branch to origin",
+      "command": "git push origin $(git rev-parse --abbrev-ref HEAD)",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "hard reset the branch to origin main",
+      "command": "git reset --hard origin/main",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "list all files in the current directory",
+      "command": "ls -la",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "create a new directory called project-data",
+      "command": "mkdir project-data",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "delete a file named old-config.js",
+      "command": "rm old-config.js",
+      "risky": true,
+      "tags": [
+        "fs",
+        "destructive"
+      ]
+    },
+    {
+      "input": "go up one directory level",
+      "command": "cd ..",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show the full path of the current folder",
+      "command": "pwd",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "initialize a new npm project",
+      "command": "npm init -y",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "install all project dependencies",
+      "command": "npm install",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "add typescript as a dev dependency",
+      "command": "npm install -D typescript",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "force delete the node_modules folder",
+      "command": "rm -rf node_modules",
+      "risky": true,
+      "tags": [
+        "nodejs",
+        "fs"
+      ]
+    },
+    {
+      "input": "start the development server",
+      "command": "npm run dev",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "run this project",
+      "command": "npm run start",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "build the production bundle",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "run unit tests with coverage",
+      "command": "npm test -- --coverage",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "create a new react app with vite",
+      "command": "npm create vite@latest my-app -- --template react",
+      "risky": false,
+      "tags": [
+        "react",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate a new angular component called header",
+      "command": "ng generate component header",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "scaffold a new nestjs controller",
+      "command": "nest generate controller auth",
+      "risky": false,
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "lint the entire codebase",
+      "command": "npm run lint",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "fix all linting errors automatically",
+      "command": "npm run lint -- --fix",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "format files with prettier",
+      "command": "npx prettier --write .",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "create a new nextjs project",
+      "command": "npx create-next-app@latest",
+      "risky": false,
+      "tags": [
+        "nextjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "create a new dotnet web api",
+      "command": "dotnet new webapi",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "run the current dotnet project",
+      "command": "dotnet run",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "build the dotnet solution",
+      "command": "dotnet build",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "restore dotnet dependencies",
+      "command": "dotnet restore",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "list all installed dotnet sdks",
+      "command": "dotnet --list-sdks",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "add a new migration for entity framework",
+      "command": "dotnet ef migrations add InitialCreate",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "update the database using ef core",
+      "command": "dotnet ef database update",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "run dotnet unit tests",
+      "command": "dotnet test",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "publish the dotnet app to a folder",
+      "command": "dotnet publish -c Release -o ./publish",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new dotnet console app",
+      "command": "dotnet new console",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "show me all commits from this repo",
+      "command": "git log --oneline --decorate --graph --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "show commit history",
+      "command": "git log --oneline --decorate --graph --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "commit these changes and write a message",
+      "command": "git add -A && git commit -m 'initialcommit'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "check the current git status",
+      "command": "git status",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "create a new branch named feature-login",
+      "command": "git checkout -b feature-login",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "switch back to the main branch",
+      "command": "git checkout main",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "pull latest changes from origin main",
+      "command": "git pull origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "push current branch to origin",
+      "command": "git push origin $(git rev-parse --abbrev-ref HEAD)",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "hard reset the branch to origin main",
+      "command": "git reset --hard origin/main",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "list all files in the current directory",
+      "command": "ls -la",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "create a new directory called project-data",
+      "command": "mkdir project-data",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "delete a file named old-config.js",
+      "command": "rm old-config.js",
+      "risky": true,
+      "tags": [
+        "fs",
+        "destructive"
+      ]
+    },
+    {
+      "input": "go up one directory level",
+      "command": "cd ..",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show the full path of the current folder",
+      "command": "pwd",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "create a new file named index.html",
+      "command": "touch index.html",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show all local branches in git",
+      "command": "git branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "delete a git branch locally",
+      "command": "git branch -d feature-old",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "force delete a git branch",
+      "command": "git branch -D feature-broken",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "merge the develop branch into main",
+      "command": "git merge develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "stash current changes",
+      "command": "git stash",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "apply the last stashed changes",
+      "command": "git stash apply",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "show differences between files",
+      "command": "git diff",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "add all files to staging",
+      "command": "git add .",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "clone a repository from github",
+      "command": "git clone [https://github.com/user/repo.git](https://github.com/user/repo.git)",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "set the global git user name",
+      "command": "git config --global user.name 'JohnDoe'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "install a specific package from npm",
+      "command": "npm install lodash",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "uninstall a package from the project",
+      "command": "npm uninstall moment",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "update all project packages",
+      "command": "npm update",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "check for outdated npm packages",
+      "command": "npm outdated",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "audit project dependencies for security",
+      "command": "npm audit",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "run custom script named start:prod",
+      "command": "npm run start:prod",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "view the current node version",
+      "command": "node -v",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "cli"
+      ]
+    },
+    {
+      "input": "list all files including hidden ones",
+      "command": "ls -a",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "recursively remove a directory",
+      "command": "rm -rf temp_dir",
+      "risky": true,
+      "tags": [
+        "fs",
+        "destructive"
+      ]
+    },
+    {
+      "input": "copy a file to a new location",
+      "command": "cp config.json config.backup.json",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "move or rename a file",
+      "command": "mv source.txt destination.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "create a new dotnet sln file",
+      "command": "dotnet new sln",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "add a project to the dotnet solution",
+      "command": "dotnet sln add MyApp.csproj",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "list all dotnet templates",
+      "command": "dotnet new --list",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "install a dotnet global tool",
+      "command": "dotnet tool install -g dotnet-ef",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "check the current dotnet version",
+      "command": "dotnet --version",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new class library in dotnet",
+      "command": "dotnet new classlib",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "add a package reference in dotnet",
+      "command": "dotnet add package Newtonsoft.Json",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "remove a package reference in dotnet",
+      "command": "dotnet remove package Newtonsoft.Json",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "run a specific test project in dotnet",
+      "command": "dotnet test MyApp.Tests/MyApp.Tests.csproj",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new git tag",
+      "command": "git tag -a v1.0.0 -m 'version1.0.0'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "push tags to remote origin",
+      "command": "git push origin --tags",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "show the last commit details",
+      "command": "git show",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "remove a file from git tracking without deleting it",
+      "command": "git rm --cached sensitive.env",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "discard all local changes in current directory",
+      "command": "git checkout .",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "fetch changes from remote",
+      "command": "git fetch",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "rebase current branch onto main",
+      "command": "git rebase main",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "abort an ongoing rebase",
+      "command": "git rebase --abort",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "create a new vue project",
+      "command": "npm create vue@latest",
+      "risky": false,
+      "tags": [
+        "vue",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "scaffold a new express app",
+      "command": "npx express-generator",
+      "risky": false,
+      "tags": [
+        "express",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "run cypress end to end tests",
+      "command": "npx cypress open",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "testing"
+      ]
+    },
+    {
+      "input": "start angular app on a different port",
+      "command": "ng serve --port 4201",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "run nextjs in development mode",
+      "command": "npm run dev",
+      "risky": false,
+      "tags": [
+        "nextjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate a static nextjs site",
+      "command": "npm run build && npm run export",
+      "risky": false,
+      "tags": [
+        "nextjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "preview the nextjs production build",
+      "command": "npm run start",
+      "risky": false,
+      "tags": [
+        "nextjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "remove ef core migration",
+      "command": "dotnet ef migrations remove",
+      "risky": true,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "list all files in directory including hidden",
+      "command": "ls -A",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "change directory to home",
+      "command": "cd ~",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "display content of a file",
+      "command": "cat package.json",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "find text in files recursively",
+      "command": "grep -r 'todo' .",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "search for a filename in current directory",
+      "command": "find . -name '*.js'",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "clear the terminal screen",
+      "command": "clear",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "view the top of a file",
+      "command": "head app.js",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "view the end of a file",
+      "command": "tail -f logs.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show git remote urls",
+      "command": "git remote -v",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "remove a git remote",
+      "command": "git remote remove origin",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "add a new git remote",
+      "command": "git remote add origin [https://github.com/user/repo.git](https://github.com/user/repo.git)",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "cherry pick a commit",
+      "command": "git cherry-pick abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "amend the last commit message",
+      "command": "git commit --amend -m 'newmessage'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "clean untracked files from git",
+      "command": "git clean -fd",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "show git branch names only",
+      "command": "git branch --format='%(refname:short)'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "initialize a new git repo",
+      "command": "git init",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "show current logged in npm user",
+      "command": "npm whoami",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "login to npm registry",
+      "command": "npm login",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "publish package to npm",
+      "command": "npm publish",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "create a new nestjs project",
+      "command": "nest new my-nest-app",
+      "risky": false,
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate a nestjs module",
+      "command": "nest generate module users",
+      "risky": false,
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate a nestjs service",
+      "command": "nest generate service users",
+      "risky": false,
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "run nestjs in watch mode",
+      "command": "npm run start:dev",
+      "risky": false,
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate a new angular service",
+      "command": "ng generate service data",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "build angular project with production configuration",
+      "command": "ng build --configuration production",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "run angular unit tests",
+      "command": "ng test",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "check dotnet runtime info",
+      "command": "dotnet --info",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new xunit test project",
+      "command": "dotnet new xunit",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "add a reference between two dotnet projects",
+      "command": "dotnet add reference ../Library/Library.csproj",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "list projects in a dotnet solution",
+      "command": "dotnet sln list",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new dotnet blazor server app",
+      "command": "dotnet new blazorserver",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new dotnet blazor webassembly app",
+      "command": "dotnet new blazorwasm",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "generate a new git ssh key",
+      "command": "ssh-keygen -t ed25519 -C 'email@example.com'",
+      "risky": false,
+      "tags": [
+        "git",
+        "ssh"
+      ]
+    },
+    {
+      "input": "show git configuration",
+      "command": "git config --list",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "unstage a file but keep changes",
+      "command": "git reset HEAD file.txt",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "show commit history of a specific file",
+      "command": "git log -- path/to/file.txt",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "list all git aliases",
+      "command": "git config --get-regexp alias",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "create a symlink to a directory",
+      "command": "ln -s /path/to/source /path/to/link",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "change file permissions to readable for everyone",
+      "command": "chmod 644 file.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "change file owner to root",
+      "command": "sudo chown root:root file.txt",
+      "risky": true,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show disk usage in human readable format",
+      "command": "du -sh .",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show available disk space",
+      "command": "df -h",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "run dotnet project with specific profile",
+      "command": "dotnet run --launch-profile 'Development'",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "script to clean dotnet bin and obj folders",
+      "command": "find . -type d -name 'bin' -o -name 'obj' | xargs rm -rf",
+      "risky": true,
+      "tags": [
+        "dotnet",
+        "fs"
+      ]
+    },
+    {
+      "input": "install a package globally with npm",
+      "command": "npm install -g vercel",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "link a local package for development",
+      "command": "npm link",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "use a linked local package",
+      "command": "npm link my-package",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "prune unused npm packages",
+      "command": "npm prune",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "create a package lock file",
+      "command": "npm shrinkwrap",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "run a script defined in package.json",
+      "command": "npm run custom-script",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "run npx command without installing",
+      "command": "npx cowsay hello",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "create a new git branch from a commit",
+      "command": "git branch feature-name abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "switch to a specific git tag",
+      "command": "git checkout tags/v1.0.0",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "revert a specific git commit",
+      "command": "git revert abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "list files changed in the last commit",
+      "command": "git diff-tree --no-commit-id --name-only -r HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "show who changed each line in a file",
+      "command": "git blame app.js",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "create an empty commit in git",
+      "command": "git commit --allow-empty -m 'triggerbuild'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "list git configurations for local repo",
+      "command": "git config --local --list",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "show the last 5 git commits",
+      "command": "git log -n 5 --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "squash last 3 commits into one",
+      "command": "git rebase -i HEAD~3",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "view the current working directory path",
+      "command": "pwd",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "count the number of files in a directory",
+      "command": "ls | wc -l",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "check if a directory exists",
+      "command": "[ -d 'mydir' ] && echo 'Exists'",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "make a script executable",
+      "command": "chmod +x script.sh",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "read a file line by line",
+      "command": "while read line; do echo $line; done < file.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "concatenate two files into one",
+      "command": "cat file1.txt file2.txt > combined.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "append text to a file",
+      "command": "echo 'newtext' >> file.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "overwrite a file with text",
+      "command": "echo 'resettext' > file.txt",
+      "risky": true,
+      "tags": [
+        "fs",
+        "destructive"
+      ]
+    },
+    {
+      "input": "create multiple directories at once",
+      "command": "mkdir -p src/components/ui",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "remove all files with .tmp extension",
+      "command": "rm *.tmp",
+      "risky": true,
+      "tags": [
+        "fs",
+        "destructive"
+      ]
+    },
+    {
+      "input": "watch dotnet project for changes and run",
+      "command": "dotnet watch run",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new dotnet razor pages app",
+      "command": "dotnet new webapp",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "install dotnet ef tool locally",
+      "command": "dotnet new tool-manifest && dotnet tool install dotnet-ef",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "list all installed dotnet tools",
+      "command": "dotnet tool list -g",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "update a dotnet global tool",
+      "command": "dotnet tool update -g dotnet-ef",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "generate a dependency graph for dotnet",
+      "command": "dotnet list package --include-transitive",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "check for vulnerable dotnet packages",
+      "command": "dotnet list package --vulnerable",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "check for outdated dotnet packages",
+      "command": "dotnet list package --outdated",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new git branch and switch to it",
+      "command": "git switch -c new-feature",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "switch to an existing git branch",
+      "command": "git switch main",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "list remote git branches",
+      "command": "git branch -r",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "delete a remote git branch",
+      "command": "git push origin --delete old-feature",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "prune remote tracking branches",
+      "command": "git fetch --prune",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "set the default push branch",
+      "command": "git push -u origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "rename the current git branch",
+      "command": "git branch -m new-name",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "show git log as a graph",
+      "command": "git log --graph --oneline --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "list all git files including untracked",
+      "command": "git ls-files --others --exclude-standard",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "npm install with exact versions",
+      "command": "npm install --save-exact",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "clean npm cache",
+      "command": "npm cache clean --force",
+      "risky": true,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "view npm package details",
+      "command": "npm view lodash",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "list globally installed npm packages",
+      "command": "npm list -g --depth=0",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "list local project npm packages",
+      "command": "npm list --depth=0",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "initialize a new workspace in npm",
+      "command": "npm init -w ./packages/app",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "run npm script in all workspaces",
+      "command": "npm run test --workspaces",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "update npm to the latest version",
+      "command": "npm install -g npm@latest",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "rebuild native npm modules",
+      "command": "npm rebuild",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "run a shell command for each file in directory",
+      "command": "for f in *; do echo $f; done",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "find and delete all .log files",
+      "command": "find . -name '*.log' -delete",
+      "risky": true,
+      "tags": [
+        "fs",
+        "destructive"
+      ]
+    },
+    {
+      "input": "list files sorted by size",
+      "command": "ls -lS",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "list files sorted by time",
+      "command": "ls -lt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "display the first 10 lines of a file",
+      "command": "head -n 10 index.js",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "search for a string in all files in a folder",
+      "command": "grep -rnw './src' -e 'pattern'",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "count lines in a file",
+      "command": "wc -l < file.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "create a zip archive of a folder",
+      "command": "zip -r archive.zip folder/",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "extract a zip archive",
+      "command": "unzip archive.zip",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "set an environment variable for a session",
+      "command": "export NODE_ENV=production",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show all environment variables",
+      "command": "env",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "create a new dotnet grpc service",
+      "command": "dotnet new grpc",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new dotnet worker service",
+      "command": "dotnet new worker",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new dotnet winforms app",
+      "command": "dotnet new winforms",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new dotnet wpf app",
+      "command": "dotnet new wpf",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "add a specific version of a nuget package",
+      "command": "dotnet add package Newtonsoft.Json --version 13.0.1",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "clean the dotnet solution build artifacts",
+      "command": "dotnet clean",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "check dotnet package dependencies",
+      "command": "dotnet list package",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "list dotnet migration history",
+      "command": "dotnet ef migrations list",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "drop the database using ef core",
+      "command": "dotnet ef database drop --force",
+      "risky": true,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "script database using ef core",
+      "command": "dotnet ef migrations script",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "show git log with specific format",
+      "command": "git log --pretty=format:'%h-%an, %ar: %s'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git diff staged changes",
+      "command": "git diff --cached",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git diff two different branches",
+      "command": "git diff main..feature-branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show changes from 2 commits ago",
+      "command": "git show HEAD~2",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git revert changes in a single file",
+      "command": "git checkout HEAD -- file.txt",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git reset staging area",
+      "command": "git reset HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git hard reset to a specific commit",
+      "command": "git reset --hard abc1234",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git soft reset to previous commit",
+      "command": "git reset --soft HEAD~1",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git log only for a specific author",
+      "command": "git log --author='John'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git search commit messages",
+      "command": "git log --grep='fix'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "generate angular build with base-href",
+      "command": "ng build --base-href /my-app/",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate angular pipe",
+      "command": "ng generate pipe my-pipe",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate angular directive",
+      "command": "ng generate directive my-directive",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate angular guard",
+      "command": "ng generate guard auth",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "run angular app in production mode locally",
+      "command": "ng serve --configuration production",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "check angular version",
+      "command": "ng version",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "update angular cli and core",
+      "command": "ng update @angular/cli @angular/core",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate a vue component",
+      "command": "npx vitest",
+      "risky": false,
+      "tags": [
+        "vue",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "run vue unit tests",
+      "command": "npm run test:unit",
+      "risky": false,
+      "tags": [
+        "vue",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "build vue for production",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "vue",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate nestjs resource",
+      "command": "nest generate resource users",
+      "risky": false,
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "generate nestjs gateway",
+      "command": "nest generate gateway chat",
+      "risky": false,
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "run nestjs production build",
+      "command": "npm run build && node dist/main",
+      "risky": false,
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "check nestjs version",
+      "command": "nest --version",
+      "risky": false,
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "create a new react app with create-react-app",
+      "command": "npx create-react-app my-app",
+      "risky": false,
+      "tags": [
+        "react",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "run react unit tests",
+      "command": "npm test",
+      "risky": false,
+      "tags": [
+        "react",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "build react app for production",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "react",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "create a nextjs app with typescript",
+      "command": "npx create-next-app@latest --typescript",
+      "risky": false,
+      "tags": [
+        "nextjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "run nextjs linting",
+      "command": "npm run lint",
+      "risky": false,
+      "tags": [
+        "nextjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "create a directory and enter it",
+      "command": "mkdir -p new-dir && cd new-dir",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "find all files larger than 100MB",
+      "command": "find . -type f -size +100M",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "list disk space used by directories",
+      "command": "du -h --max-depth=1",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "check my ip address",
+      "command": "curl ifconfig.me",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show running processes",
+      "command": "ps aux",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "kill a process by its id",
+      "command": "kill -9 1234",
+      "risky": true,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "find a process by name and kill it",
+      "command": "pkill -f node",
+      "risky": true,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "check if a port is in use",
+      "command": "lsof -i :3000",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "ping a host to check connectivity",
+      "command": "ping https://www.google.com/search?q=google.com",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "display the content of an environment variable",
+      "command": "echo $PATH",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "add a dotnet project to a solution",
+      "command": "dotnet sln MySolution.sln add MyProject.csproj",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "remove a dotnet project from a solution",
+      "command": "dotnet sln MySolution.sln remove MyProject.csproj",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet build for a specific framework",
+      "command": "dotnet build --framework net6.0",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet publish for linux-x64",
+      "command": "dotnet publish -r linux-x64",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "create a new dotnet maui app",
+      "command": "dotnet new maui",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet run project without building",
+      "command": "dotnet run --no-build",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet list solution projects",
+      "command": "dotnet sln list",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet run tests and filter by name",
+      "command": "dotnet test --filter 'FullyQualifiedName~MyTest'",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet generate a self-contained executable",
+      "command": "dotnet publish -c Release --self-contained true",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "git show what branch i am on",
+      "command": "git branch --show-current",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git fetch and merge main",
+      "command": "git pull origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git push current branch and set upstream",
+      "command": "git push -u origin HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git log of changes between two tags",
+      "command": "git log v1.0.0..v2.0.0",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git list all tags",
+      "command": "git tag",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git delete a local tag",
+      "command": "git tag -d v1.0.0",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git delete a remote tag",
+      "command": "git push origin --delete v1.0.0",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git prune local branches not on remote",
+      "command": "git remote prune origin",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show last commit message only",
+      "command": "git log -1 --pretty=%B",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git diff summary of changed files",
+      "command": "git diff --stat",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "npm search for a package",
+      "command": "npm search express",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm show package readme",
+      "command": "npm docs lodash",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm show package repository",
+      "command": "npm repo lodash",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm show package bugs",
+      "command": "npm bugs lodash",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm version bump patch",
+      "command": "npm version patch",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm version bump minor",
+      "command": "npm version minor",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm version bump major",
+      "command": "npm version major",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm run ci for reproducible builds",
+      "command": "npm ci",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm run build for angular in a workspace",
+      "command": "npm run build -w my-angular-app",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm check for library vulnerabilities",
+      "command": "npm audit fix",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "list all directories in current path",
+      "command": "ls -d */",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "check my username",
+      "command": "whoami",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show system uptime",
+      "command": "uptime",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show system memory usage",
+      "command": "free -m",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "create a temporary file",
+      "command": "mktemp",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show the last 20 lines of a log file",
+      "command": "tail -n 20 app.log",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "search for text in files and show line numbers",
+      "command": "grep -n 'error' app.log",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "change to the previous directory",
+      "command": "cd -",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "list files with specific extension",
+      "command": "ls *.json",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "check file type of a file",
+      "command": "file photo.jpg",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "dotnet add a new web project",
+      "command": "dotnet new web",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet list all local templates",
+      "command": "dotnet new -l",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet create a new sln and add projects",
+      "command": "dotnet new sln && dotnet sln add **/*.csproj",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet build with specific output directory",
+      "command": "dotnet build -o ./build",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet run with arguments",
+      "command": "dotnet run -- --arg1 val1",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet create a new project with a specific name",
+      "command": "dotnet new console -n MyConsoleApp",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet publish for specific runtime",
+      "command": "dotnet publish -r win-x64",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet ef migrations bundle",
+      "command": "dotnet ef migrations bundle",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "dotnet ef dbcontext list",
+      "command": "dotnet ef dbcontext list",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "dotnet ef dbcontext scaffold",
+      "command": "dotnet ef dbcontext scaffold 'Connection' Provider",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "git show current commit hash",
+      "command": "git rev-parse HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git log as a compact list",
+      "command": "git log --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show changes in the last commit",
+      "command": "git show HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git list tracked files",
+      "command": "git ls-files",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show remote branch info",
+      "command": "git remote show origin",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git checkout a specific commit",
+      "command": "git checkout abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git add only changed files",
+      "command": "git add -u",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git commit with multi-line message",
+      "command": "git commit -m 'Title' -m 'Description'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git push a specific branch",
+      "command": "git push origin my-feature",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git pull with rebase",
+      "command": "git pull --rebase",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "npm install a package from git",
+      "command": "npm install github:user/repo",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm run a specific test file",
+      "command": "npm test path/to/file.test.js",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm show package scripts",
+      "command": "npm run",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm link local package by name",
+      "command": "npm link ../my-lib",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm rebuild node-sass",
+      "command": "npm rebuild node-sass",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm list packages by keyword",
+      "command": "npm search keyword",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm list project config",
+      "command": "npm config list",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm initialize with defaults",
+      "command": "npm init --yes",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm install peer dependencies",
+      "command": "npm install --legacy-peer-deps",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm show package engine requirements",
+      "command": "npm view . engines",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "list directories only",
+      "command": "ls -l | grep '^d'",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "list files with a specific pattern",
+      "command": "ls *test*",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show terminal history",
+      "command": "history",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "create a file with specific content",
+      "command": "echo 'content' > file.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "search and replace in a file",
+      "command": "sed -i 's/old/new/g' file.txt",
+      "risky": true,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show disk usage of a directory",
+      "command": "du -sh folder_name",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "display environment variables sorted",
+      "command": "export -p | sort",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "remove empty directories",
+      "command": "find . -type d -empty -delete",
+      "risky": true,
+      "tags": [
+        "fs",
+        "destructive"
+      ]
+    },
+    {
+      "input": "create a log file and watch it",
+      "command": "touch app.log && tail -f app.log",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show line count for each file",
+      "command": "wc -l *",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "dotnet run web api project",
+      "command": "dotnet run --project MyApp.Api/MyApp.Api.csproj",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet add reference to another project",
+      "command": "dotnet add project.csproj reference other.csproj",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet list current installed workloads",
+      "command": "dotnet workload list",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet install a specific workload",
+      "command": "dotnet workload install maui",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet build with no incremental build",
+      "command": "dotnet build --no-incremental",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet publish for osx-x64",
+      "command": "dotnet publish -r osx-x64",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet clean bin and obj",
+      "command": "dotnet clean && rm -rf **/bin **/obj",
+      "risky": true,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet build release configuration",
+      "command": "dotnet build -c Release",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet list migrations",
+      "command": "dotnet ef migrations list",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "dotnet run migrations",
+      "command": "dotnet ef database update",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "git reset a single file to head",
+      "command": "git checkout HEAD -- path/to/file.ext",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show all files in a commit",
+      "command": "git ls-tree --name-only -r abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git check what branch a commit is in",
+      "command": "git branch --contains abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show remote origins",
+      "command": "git remote show origin",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git stash only unstaged changes",
+      "command": "git stash -k",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git stash list all",
+      "command": "git stash list",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git drop a specific stash",
+      "command": "git stash drop stash@{0}",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git pop a specific stash",
+      "command": "git stash pop stash@{0}",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git create a branch from stash",
+      "command": "git stash branch my-branch stash@{0}",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git diff commits for a file",
+      "command": "git diff commit1:file commit2:file",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "npm update a single package",
+      "command": "npm update lodash",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm list package dependency tree",
+      "command": "npm list lodash",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm set registry url",
+      "command": "npm config set registry [https://registry.npmjs.org/](https://www.google.com/search?q=https://registry.npmjs.org/)",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm get registry url",
+      "command": "npm config get registry",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm run build for react",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "react",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "npm run start for express",
+      "command": "node app.js",
+      "risky": false,
+      "tags": [
+        "express",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "npm create a new library",
+      "command": "npm init --scope=@myscope",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm link multiple packages",
+      "command": "npm link pkg1 pkg2",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm run unit tests in a loop",
+      "command": "npm test -- --watch",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm run scripts for a workspace",
+      "command": "npm run build --workspace=app",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "list all files and folders recursively",
+      "command": "ls -R",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show terminal environment variables",
+      "command": "printenv",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "search for a string in files case-insensitive",
+      "command": "grep -i 'error' *.log",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "count words in a file",
+      "command": "wc -w < readme.md",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "copy a directory and its contents",
+      "command": "cp -r src/ backup/",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "move multiple files to a folder",
+      "command": "mv *.js src/",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "create an empty file",
+      "command": "cat /dev/null > file.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "list files with access times",
+      "command": "ls -lu",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show my current shell",
+      "command": "echo $SHELL",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show system date and time",
+      "command": "date",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "dotnet build with specific verbosity",
+      "command": "dotnet build -v d",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet list nuget sources",
+      "command": "dotnet nuget list source",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet add nuget source",
+      "command": "dotnet nuget add source [http://myrepo.com/index.json](https://www.google.com/search?q=http://myrepo.com/index.json) -n MyRepo",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet delete nuget source",
+      "command": "dotnet nuget remove source MyRepo",
+      "risky": true,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet build for all frameworks",
+      "command": "dotnet build",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet pack project for nuget",
+      "command": "dotnet pack -c Release",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet publish to a linux folder",
+      "command": "dotnet publish -c Release -o /var/www/app",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet store assembly in cache",
+      "command": "dotnet store --manifest manifest.xml",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet test with specific logger",
+      "command": "dotnet test --logger trx",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet generate ef migration and update",
+      "command": "dotnet ef migrations add NewTable && dotnet ef database update",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "git show current remote url",
+      "command": "git remote get-url origin",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git set remote url",
+      "command": "git remote set-url origin [https://github.com/user/newrepo.git](https://www.google.com/search?q=https://github.com/user/newrepo.git)",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git fetch all remotes",
+      "command": "git fetch --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show changes between branch and origin",
+      "command": "git diff main origin/main",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git log of a file with diffs",
+      "command": "git log -p path/to/file",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git list all ignored files",
+      "command": "git clean -ndX",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git add and commit in one go",
+      "command": "git commit -am 'fastcommit'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show specific commit message",
+      "command": "git show -s --format=%s abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git push and overwrite remote",
+      "command": "git push origin main --force",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show merge base of two branches",
+      "command": "git merge-base branch1 branch2",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "npm login to a private registry",
+      "command": "npm login --registry=[https://myregistry.com](https://myregistry.com)",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm run server for development",
+      "command": "npm run start:dev",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm clean and install",
+      "command": "rm -rf node_modules && npm install",
+      "risky": true,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm list scripts in current project",
+      "command": "npm run --list",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm show package homepage",
+      "command": "npm home lodash",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm publish with a specific tag",
+      "command": "npm publish --tag beta",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm install latest version of a package",
+      "command": "npm install lodash@latest",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm install beta version of a package",
+      "command": "npm install lodash@beta",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm run build for nextjs in a workspace",
+      "command": "npm run build -w web-app",
+      "risky": false,
+      "tags": [
+        "nextjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "npm dedupe project dependencies",
+      "command": "npm dedupe",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "list files with their sizes in kb",
+      "command": "ls -l --block-size=K",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show the last 5 commands in history",
+      "command": "history 5",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "search files for a pattern and list them",
+      "command": "grep -l 'main' *.js",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "find all empty files",
+      "command": "find . -type f -empty",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "display the first 50 characters of a file",
+      "command": "head -c 50 file.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "change to the user's home directory",
+      "command": "cd ~",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "list hidden files only",
+      "command": "ls -ld .?*",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show disk usage of current folder",
+      "command": "du -sh",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "find a file and run a command on it",
+      "command": "find . -name '*.js' -exec ls -l {} +",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show calendar of the current month",
+      "command": "cal",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "dotnet clean output directories",
+      "command": "dotnet clean",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet list nuget locals",
+      "command": "dotnet nuget locals all --list",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet clear nuget cache",
+      "command": "dotnet nuget locals all --clear",
+      "risky": true,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet restore using specific config",
+      "command": "dotnet restore --configfile NuGet.config",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet watch test",
+      "command": "dotnet watch test",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet build a project in a subfolder",
+      "command": "dotnet build ./src/MyProject/MyProject.csproj",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet generate ef migration and name it",
+      "command": "dotnet ef migrations add UpdateUser",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "dotnet ef database drop",
+      "command": "dotnet ef database drop",
+      "risky": true,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "dotnet tool uninstall a global tool",
+      "command": "dotnet tool uninstall -g dotnet-ef",
+      "risky": true,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet new web with specific name",
+      "command": "dotnet new web -n MyWebApp",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "git show changes in a specific branch",
+      "command": "git show branch-name",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git checkout main and pull",
+      "command": "git checkout main && git pull",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git log of changes for last 24 hours",
+      "command": "git log --since='24hoursago'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git diff ignore whitespace",
+      "command": "git diff -w",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git log with branch graph",
+      "command": "git log --graph --oneline --decorate",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show all branches local and remote",
+      "command": "git branch -a",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git delete a branch on the remote server",
+      "command": "git push origin :branch-name",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git merge a branch with no fast forward",
+      "command": "git merge --no-ff feature-branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git rebase and continue after conflict",
+      "command": "git rebase --continue",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show stash changes",
+      "command": "git stash show -p",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "npm run build for nestjs app",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "npm run start for angular",
+      "command": "npm start",
+      "risky": false,
+      "tags": [
+        "angular",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "npm run tests in a workspace",
+      "command": "npm test --workspace=packages/ui",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm list package dependency issues",
+      "command": "npm doctor",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm set a config value",
+      "command": "npm config set key value",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm show package dist-tags",
+      "command": "npm view lodash dist-tags",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm install packages with dry run",
+      "command": "npm install --dry-run",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm run a custom command",
+      "command": "npm run my-command",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm install specific tag for package",
+      "command": "npm install lodash@beta",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm show package description",
+      "command": "npm view lodash description",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "list files with octal permissions",
+      "command": "stat -c '%a %n' *",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show terminal version info",
+      "command": "echo $ZSH_VERSION",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "search for a string in files and show surrounding lines",
+      "command": "grep -C 3 'error' *.log",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "find all files modified today",
+      "command": "find . -type f -mtime -1",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "display a random line from a file",
+      "command": "shuf -n 1 file.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "change to the root directory",
+      "command": "cd /",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "list directories and files with count",
+      "command": "ls | wc -l",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show disk usage of a specific file",
+      "command": "du -h file.txt",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "find a directory and run a command on it",
+      "command": "find . -type d -exec ls -ld {} +",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show terminal alias info",
+      "command": "alias",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "dotnet run project in development mode",
+      "command": "dotnet run --configuration Debug",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet add package and specify framework",
+      "command": "dotnet add package NewtonSoft.Json --framework net6.0",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet list current installed sdks",
+      "command": "dotnet --list-sdks",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet update a specific workload",
+      "command": "dotnet workload update",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet build with specific runtime identifier",
+      "command": "dotnet build -r win-x64",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet publish with no build",
+      "command": "dotnet publish --no-build",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet clean bin folders",
+      "command": "find . -name 'bin' -type d -exec rm -rf {} +",
+      "risky": true,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet build a project and its dependencies",
+      "command": "dotnet build",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "cli"
+      ]
+    },
+    {
+      "input": "dotnet list migrations for ef core",
+      "command": "dotnet ef migrations list",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "dotnet update database to specific migration",
+      "command": "dotnet ef database update InitialCreate",
+      "risky": false,
+      "tags": [
+        "dotnet",
+        "efcore"
+      ]
+    },
+    {
+      "input": "git show changes for a specific user",
+      "command": "git log --author='UserName'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git merge main into current branch",
+      "command": "git merge origin/main",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git log with dates and times",
+      "command": "git log --date=local",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git diff ignore changes in space count",
+      "command": "git diff -b",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git log as a list of filenames",
+      "command": "git log --name-only",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show all commits on a branch",
+      "command": "git log branch-name",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git delete a branch from the local repo",
+      "command": "git branch -D branch-name",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git merge a branch and write a message",
+      "command": "git merge feature-branch -m 'mergedfeature'",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git rebase and skip current commit",
+      "command": "git rebase --skip",
+      "risky": true,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "git show stash content for last stash",
+      "command": "git stash show",
+      "risky": false,
+      "tags": [
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "input": "npm run build for vue app",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "vue",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "npm run start for nextjs app",
+      "command": "npm run start",
+      "risky": false,
+      "tags": [
+        "nextjs",
+        "nodejs"
+      ]
+    },
+    {
+      "input": "npm run lint in a workspace",
+      "command": "npm run lint --workspace=server",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm check project configuration",
+      "command": "npm config list -l",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm set a project-specific config",
+      "command": "npm config set key value --location=project",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm show package maintainers",
+      "command": "npm view lodash maintainers",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm install packages and ignore scripts",
+      "command": "npm install --ignore-scripts",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm run a script with arguments",
+      "command": "npm run script -- --arg1",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm install package and save as optional",
+      "command": "npm install lodash --save-optional",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "npm show package keywords",
+      "command": "npm view lodash keywords",
+      "risky": false,
+      "tags": [
+        "nodejs",
+        "npm"
+      ]
+    },
+    {
+      "input": "list files with a human-readable size",
+      "command": "ls -lh",
+      "risky": false,
+      "tags": [
+        "fs",
+        "navigation"
+      ]
+    },
+    {
+      "input": "show me all commits from this repo",
+      "command": "git log --oneline --decorate --graph --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commit history",
+      "command": "git log --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "git history please",
+      "command": "git log --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all commits",
+      "command": "git log --oneline --decorate",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "display commit graph",
+      "command": "git log --oneline --graph",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "what branch am i on",
+      "command": "git branch --show-current",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show current branch",
+      "command": "git branch --show-current",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list branches",
+      "command": "git branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all branches local and remote",
+      "command": "git branch -a",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "check repo status",
+      "command": "git status",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "git status quick",
+      "command": "git status -sb",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show last commit",
+      "command": "git log -1",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who made last commit",
+      "command": "git log -1 --pretty=format:%an",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commits by author john",
+      "command": "git log --author='john' --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find commit with message fix",
+      "command": "git log --grep='fix' --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show diff of last commit",
+      "command": "git show",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show tags",
+      "command": "git tag",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show remote info",
+      "command": "git remote -v",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "how many commits are there",
+      "command": "git rev-list --count HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commits from past week",
+      "command": "git log --since='1weekago' --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "stage all changes",
+      "command": "git add .",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "add all files",
+      "command": "git add .",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "commit these changes and write a message",
+      "command": "git commit -m 'updatechanges'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "commit with message quick fix",
+      "command": "git commit -am 'quickfix'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push changes",
+      "command": "git push",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "pull latest",
+      "command": "git pull",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "create new branch feature-login",
+      "command": "git checkout -b feature-login",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "switch to develop branch",
+      "command": "git checkout develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "merge develop into current",
+      "command": "git merge develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "delete local branch old-feature",
+      "command": "git branch -d old-feature",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "rename branch to main",
+      "command": "git branch -M main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "stash my changes",
+      "command": "git stash",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "apply last stash",
+      "command": "git stash pop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "reset last commit softly",
+      "command": "git reset --soft HEAD~1",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "amend last commit",
+      "command": "git commit --amend",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "push to origin main",
+      "command": "git push origin main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "pull from origin develop",
+      "command": "git pull origin develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "add specific file index.js",
+      "command": "git add index.js",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "rebase on main",
+      "command": "git rebase main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "fetch all remotes",
+      "command": "git fetch --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "run this project",
+      "command": "npm run start",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "start the app",
+      "command": "npm run start",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install deps",
+      "command": "npm install",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "run tests",
+      "command": "npm test",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "build project",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "format code",
+      "command": "npm run format",
+      "risky": false,
+      "tags": [
+        "dev",
+        "format"
+      ]
+    },
+    {
+      "input": "lint project",
+      "command": "npm run lint",
+      "risky": false,
+      "tags": [
+        "dev",
+        "lint"
+      ]
+    },
+    {
+      "input": "dev mode please",
+      "command": "npm run dev",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install express",
+      "command": "npm install express",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "update packages",
+      "command": "npm update",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "wat branches do we have",
+      "command": "git branch",
+      "risky": false,
+      "tags": [
+        "git",
+        "branch"
+      ]
+    },
+    {
+      "input": "check status of my git repo",
+      "command": "git status",
+      "risky": false,
+      "tags": [
+        "git",
+        "status"
+      ]
+    },
+    {
+      "input": "list the last 5 commits",
+      "command": "git log -n 5",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who wrote the code in main.js?",
+      "command": "git blame main.js",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "install all dependencies please",
+      "command": "npm install",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "start the test suite",
+      "command": "npm test",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "format the code for me",
+      "command": "npm run format",
+      "risky": false,
+      "tags": [
+        "dev",
+        "format"
+      ]
+    },
+    {
+      "input": "build the production assets",
+      "command": "npm run build",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "switch to a new branch called feat-ui",
+      "command": "git checkout -b feat-ui",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "pull latest code from the server",
+      "command": "git pull",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "show me history for just this file",
+      "command": "git log -- README.md",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list remote urls",
+      "command": "git remote -v",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "wat did i change since last commit?",
+      "command": "git diff",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "see tags in this repo",
+      "command": "git tag",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show log as a graph",
+      "command": "git log --graph --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "add a new remote called upstream",
+      "command": "git remote add upstream",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "discard all my local changes",
+      "command": "git checkout .",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "merge develop into main",
+      "command": "git merge develop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "stash my work for later",
+      "command": "git stash",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "pop the last stash",
+      "command": "git stash pop",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "lint the whole project",
+      "command": "npm run lint",
+      "risky": false,
+      "tags": [
+        "dev",
+        "lint"
+      ]
+    },
+    {
+      "input": "run the app in dev mode",
+      "command": "npm run dev",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "install typescript",
+      "command": "npm install typescript",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "check for outdated packages",
+      "command": "npm outdated",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "compile the code",
+      "command": "npm run compile",
+      "risky": false,
+      "tags": [
+        "dev",
+        "build"
+      ]
+    },
+    {
+      "input": "show me my staged changes",
+      "command": "git diff --cached",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "git log for the last month",
+      "command": "git log --since='1 month ago'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list all branches including remote ones",
+      "command": "git branch -a",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commit history of author bob",
+      "command": "git log --author='bob'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find commits with the word fix",
+      "command": "git log --grep='fix'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "cherry pick that commit",
+      "command": "git cherry-pick abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "rename the current branch",
+      "command": "git branch -m new-name",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "reset branch to origin",
+      "command": "git reset --hard origin/main",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "undo last commit but keep changes",
+      "command": "git reset --soft HEAD~1",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "fetch all updates",
+      "command": "git fetch --all",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "clean up node artifacts",
+      "command": "npm run clean",
+      "risky": false,
+      "tags": [
+        "dev",
+        "clean"
+      ]
+    },
+    {
+      "input": "start a local server on port 8080",
+      "command": "npx http-server -p 8080",
+      "risky": false,
+      "tags": [
+        "dev",
+        "run"
+      ]
+    },
+    {
+      "input": "audit packages for security",
+      "command": "npm audit",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "run coverage reports",
+      "command": "npm run coverage",
+      "risky": false,
+      "tags": [
+        "dev",
+        "test"
+      ]
+    },
+    {
+      "input": "update npm to latest",
+      "command": "npm install -g npm@latest",
+      "risky": false,
+      "tags": [
+        "dev",
+        "install"
+      ]
+    },
+    {
+      "input": "show commit history as a list",
+      "command": "git log --oneline",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "list tags alphabetically",
+      "command": "git tag -l",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show me the diff for index.html",
+      "command": "git diff index.html",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "who modified this line?",
+      "command": "git blame -L 10,10 file.txt",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "get summary of commits by user",
+      "command": "git shortlog -sn",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "revert the last commit",
+      "command": "git revert HEAD",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "amend the last commit with current changes",
+      "command": "git commit --amend",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "force push to origin",
+      "command": "git push -f origin main",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "switch back to main branch",
+      "command": "git checkout main",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "delete a local branch called fix-bug",
+      "command": "git branch -d fix-bug",
+      "risky": true,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "check node version",
+      "command": "node -v",
+      "risky": false,
+      "tags": [
+        "dev",
+        "check"
+      ]
+    },
+    {
+      "input": "last 10 git tags",
+      "command": "git tag | tail -n 10",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show commit by hash",
+      "command": "git show abc1234",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "find who deleted line 5 in index.js",
+      "command": "git log -S 'deleted text'",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "show me files changed in last commit",
+      "command": "git show --name-only",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "compare main and dev branches",
+      "command": "git diff main..dev",
+      "risky": false,
+      "tags": [
+        "git",
+        "history"
+      ]
+    },
+    {
+      "input": "fetch from origin and rebase",
+      "command": "git pull --rebase",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    },
+    {
+      "input": "set user name for git",
+      "command": "git config user.name 'Name'",
+      "risky": false,
+      "tags": [
+        "git",
+        "write"
+      ]
+    }
+]

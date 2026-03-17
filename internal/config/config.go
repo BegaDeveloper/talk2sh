@@ -6,25 +6,29 @@ import (
 )
 
 type Config struct {
-	OllamaEnabled      bool
+	StrictMode         bool
 	OllamaURL          string
 	OllamaModel        string
 	TrainingDataFile   string
+	CommandCatalogFile string
 	HistoryFile        string
 	AutoYes            bool
 	DryRun             bool
 	MaxPromptExamples  int
+	MaxCatalogExamples int
 	CommandTimeoutSecs int
 }
 
 func Load() Config {
 	return Config{
-		OllamaEnabled:      readBoolEnv("TALK2SH_USE_OLLAMA", true),
+		StrictMode:         readBoolEnv("TALK2SH_STRICT_MODE", true),
 		OllamaURL:          readStringEnv("TALK2SH_OLLAMA_URL", "http://localhost:11434"),
-		OllamaModel:        readStringEnv("TALK2SH_OLLAMA_MODEL", "llama3.2"),
+		OllamaModel:        readStringEnv("TALK2SH_OLLAMA_MODEL", "llama3.1"),
 		TrainingDataFile:   readStringEnv("TALK2SH_TRAINING_FILE", "data/training/intent_training_data.jsonl"),
+		CommandCatalogFile: readStringEnv("TALK2SH_COMMAND_CATALOG_FILE", "data/catalog/command_catalog_node_dotnet_git.jsonl"),
 		HistoryFile:        readStringEnv("TALK2SH_HISTORY_FILE", ".talk2sh_history"),
 		MaxPromptExamples:  readIntEnv("TALK2SH_MAX_PROMPT_EXAMPLES", 8),
+		MaxCatalogExamples: readIntEnv("TALK2SH_MAX_CATALOG_EXAMPLES", 12),
 		CommandTimeoutSecs: readIntEnv("TALK2SH_COMMAND_TIMEOUT_SECS", 120),
 	}
 }

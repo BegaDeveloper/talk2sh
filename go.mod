@@ -1,3 +1,3 @@
-module github.com/your-org/talk2sh
+module github.com/BegaDeveloper/talk2sh
 
 go 1.22.0

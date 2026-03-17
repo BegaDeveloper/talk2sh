@@ -1,0 +1,100 @@
+{"input":"initialize a new git repository","expected_command":"git init","expected_risky":false,"tags":["git","setup"]}
+{"input":"clone a repository with submodules","expected_command":"git clone --recurse-submodules [url]","expected_risky":false,"tags":["git","setup"]}
+{"input":"remove a file from git but keep it locally","expected_command":"git rm --cached file.txt","expected_risky":true,"tags":["git","write"]}
+{"input":"show who changed each line of a file","expected_command":"git blame file.txt","expected_risky":false,"tags":["git","history"]}
+{"input":"view the reflog to find lost commits","expected_command":"git reflog","expected_risky":false,"tags":["git","history"]}
+{"input":"create a new tag for version 1.0.0","expected_command":"git tag -a v1.0.0 -m 'Version 1.0.0'","expected_risky":false,"tags":["git","write"]}
+{"input":"push tags to remote server","expected_command":"git push origin --tags","expected_risky":false,"tags":["git","write"]}
+{"input":"prune deleted remote branches","expected_command":"git fetch -p","expected_risky":false,"tags":["git","write"]}
+{"input":"combine the last 3 commits into one","expected_command":"git rebase -i HEAD~3","expected_risky":true,"tags":["git","write"]}
+{"input":"search for a string in git commit history","expected_command":"git log -S 'search_term'","expected_risky":false,"tags":["git","history"]}
+{"input":"show current git config","expected_command":"git config --list","expected_risky":false,"tags":["git","info"]}
+{"input":"list all stashed changes","expected_command":"git stash list","expected_risky":false,"tags":["git","history"]}
+{"input":"clear all stashes","expected_command":"git stash clear","expected_risky":true,"tags":["git","write"]}
+{"input":"temporary ignore file changes","expected_command":"git update-index --assume-unchanged [file]","expected_risky":false,"tags":["git","write"]}
+{"input":"show only the merge commits","expected_command":"git log --merges","expected_risky":false,"tags":["git","history"]}
+{"input":"abort an ongoing merge","expected_command":"git merge --abort","expected_risky":true,"tags":["git","write"]}
+{"input":"check if branch is merged into main","expected_command":"git branch --merged main","expected_risky":false,"tags":["git","history"]}
+{"input":"edit the global git ignore file","expected_command":"git config --global core.excludesfile ~/.gitignore_global","expected_risky":false,"tags":["git","setup"]}
+{"input":"view changes word by word","expected_command":"git diff --word-diff","expected_risky":false,"tags":["git","history"]}
+{"input":"show total number of commits","expected_command":"git rev-list --count --all","expected_risky":false,"tags":["git","history"]}
+{"input":"create a new react app","expected_command":"npx create-react-app my-app","expected_risky":false,"tags":["node","react","setup"]}
+{"input":"start react development server","expected_command":"npm start","expected_risky":false,"tags":["node","react","run"]}
+{"input":"build react app for production","expected_command":"npm run build","expected_risky":false,"tags":["node","react","build"]}
+{"input":"test react components","expected_command":"npm test","expected_risky":false,"tags":["node","react","test"]}
+{"input":"install react router","expected_command":"npm install react-router-dom","expected_risky":false,"tags":["node","react","install"]}
+{"input":"create new angular project","expected_command":"ng new my-project","expected_risky":false,"tags":["node","angular","setup"]}
+{"input":"serve angular app locally","expected_command":"ng serve","expected_risky":false,"tags":["node","angular","run"]}
+{"input":"generate angular component","expected_command":"ng generate component my-comp","expected_risky":false,"tags":["node","angular","write"]}
+{"input":"generate angular service","expected_command":"ng generate service my-service","expected_risky":false,"tags":["node","angular","write"]}
+{"input":"build angular app for prod","expected_command":"ng build --prod","expected_risky":false,"tags":["node","angular","build"]}
+{"input":"run angular unit tests","expected_command":"ng test","expected_risky":false,"tags":["node","angular","test"]}
+{"input":"run angular end to end tests","expected_command":"ng e2e","expected_risky":false,"tags":["node","angular","test"]}
+{"input":"create new nextjs app","expected_command":"npx create-next-app@latest","expected_risky":false,"tags":["node","next","setup"]}
+{"input":"run nextjs dev server","expected_command":"npm run dev","expected_risky":false,"tags":["node","next","run"]}
+{"input":"build nextjs for production","expected_command":"npm run build","expected_risky":false,"tags":["node","next","build"]}
+{"input":"start nextjs production server","expected_command":"npm run start","expected_risky":false,"tags":["node","next","run"]}
+{"input":"export nextjs as static html","expected_command":"next export","expected_risky":false,"tags":["node","next","build"]}
+{"input":"install next auth","expected_command":"npm install next-auth","expected_risky":false,"tags":["node","next","install"]}
+{"input":"initialize express app","expected_command":"npx express-generator","expected_risky":false,"tags":["node","express","setup"]}
+{"input":"start express app with nodemon","expected_command":"nodemon app.js","expected_risky":false,"tags":["node","express","run"]}
+{"input":"install body parser for express","expected_command":"npm install body-parser","expected_risky":false,"tags":["node","express","install"]}
+{"input":"install cors middleware","expected_command":"npm install cors","expected_risky":false,"tags":["node","express","install"]}
+{"input":"create nestjs project","expected_command":"nest new project-name","expected_risky":false,"tags":["node","nest","setup"]}
+{"input":"start nestjs in dev mode","expected_command":"npm run start:dev","expected_risky":false,"tags":["node","nest","run"]}
+{"input":"generate nestjs controller","expected_command":"nest generate controller cats","expected_risky":false,"tags":["node","nest","write"]}
+{"input":"generate nestjs module","expected_command":"nest generate module cats","expected_risky":false,"tags":["node","nest","write"]}
+{"input":"run nestjs production build","expected_command":"npm run build","expected_risky":false,"tags":["node","nest","build"]}
+{"input":"run nestjs unit tests","expected_command":"npm run test","expected_risky":false,"tags":["node","nest","test"]}
+{"input":"run nestjs e2e tests","expected_command":"npm run test:e2e","expected_risky":false,"tags":["node","nest","test"]}
+{"input":"create new dotnet web api","expected_command":"dotnet new webapi -n MyApi","expected_risky":false,"tags":[".net","setup"]}
+{"input":"create new dotnet console app","expected_command":"dotnet new console -n MyApp","expected_risky":false,"tags":[".net","setup"]}
+{"input":"create new dotnet mvc app","expected_command":"dotnet new mvc -n MyMvc","expected_risky":false,"tags":[".net","setup"]}
+{"input":"run dotnet application","expected_command":"dotnet run","expected_risky":false,"tags":[".net","run"]}
+{"input":"build dotnet project","expected_command":"dotnet build","expected_risky":false,"tags":[".net","build"]}
+{"input":"restore dotnet packages","expected_command":"dotnet restore","expected_risky":false,"tags":[".net","install"]}
+{"input":"publish dotnet app for release","expected_command":"dotnet publish -c Release","expected_risky":false,"tags":[".net","build"]}
+{"input":"run dotnet tests","expected_command":"dotnet test","expected_risky":false,"tags":[".net","test"]}
+{"input":"add nuget package","expected_command":"dotnet add package Newtonsoft.Json","expected_risky":false,"tags":[".net","install"]}
+{"input":"remove nuget package","expected_command":"dotnet remove package Newtonsoft.Json","expected_risky":false,"tags":[".net","install"]}
+{"input":"list dotnet installed sdks","expected_command":"dotnet --list-sdks","expected_risky":false,"tags":[".net","info"]}
+{"input":"list dotnet installed runtimes","expected_command":"dotnet --list-runtimes","expected_risky":false,"tags":[".net","info"]}
+{"input":"create dotnet solution file","expected_command":"dotnet new sln","expected_risky":false,"tags":[".net","setup"]}
+{"input":"add project to dotnet solution","expected_command":"dotnet sln add MyApp.csproj","expected_risky":false,"tags":[".net","setup"]}
+{"input":"clean dotnet build artifacts","expected_command":"dotnet clean","expected_risky":false,"tags":[".net","build"]}
+{"input":"install dotnet ef tool globally","expected_command":"dotnet tool install --global dotnet-ef","expected_risky":false,"tags":[".net","setup"]}
+{"input":"add entity framework migration","expected_command":"dotnet ef migrations add InitialCreate","expected_risky":false,"tags":[".net","write"]}
+{"input":"update database with ef","expected_command":"dotnet ef database update","expected_risky":true,"tags":[".net","write"]}
+{"input":"generate ef dbcontext from database","expected_command":"dotnet ef dbcontext scaffold [conn] Microsoft.EntityFrameworkCore.SqlServer","expected_risky":false,"tags":[".net","write"]}
+{"input":"watch dotnet project for changes","expected_command":"dotnet watch run","expected_risky":false,"tags":[".net","run"]}
+{"input":"create dotnet class library","expected_command":"dotnet new classlib","expected_risky":false,"tags":[".net","setup"]}
+{"input":"add project reference in dotnet","expected_command":"dotnet add reference ../Lib/Lib.csproj","expected_risky":false,"tags":[".net","setup"]}
+{"input":"check for dotnet tool updates","expected_command":"dotnet tool update --global [tool]","expected_risky":false,"tags":[".net","setup"]}
+{"input":"list npm packages globally","expected_command":"npm list -g --depth=0","expected_risky":false,"tags":["node","info"]}
+{"input":"force clean npm cache","expected_command":"npm cache clean --force","expected_risky":true,"tags":["node","setup"]}
+{"input":"check for npm security vulnerabilities","expected_command":"npm audit fix","expected_risky":false,"tags":["node","check"]}
+{"input":"run custom npm script","expected_command":"npm run [script-name]","expected_risky":false,"tags":["node","run"]}
+{"input":"install node types for typescript","expected_command":"npm install @types/node --save-dev","expected_risky":false,"tags":["node","install"]}
+{"input":"update all npm packages","expected_command":"npm update","expected_risky":false,"tags":["node","install"]}
+{"input":"initialize npm in a folder","expected_command":"npm init -y","expected_risky":false,"tags":["node","setup"]}
+{"input":"show commit history of specific author","expected_command":"git log --author='[name]'","expected_risky":false,"tags":["git","history"]}
+{"input":"checkout a remote branch","expected_command":"git checkout -t origin/[branch]","expected_risky":false,"tags":["git","write"]}
+{"input":"rename a git remote","expected_command":"git remote rename origin upstream","expected_risky":false,"tags":["git","write"]}
+{"input":"list all files tracked by git","expected_command":"git ls-files","expected_risky":false,"tags":["git","history"]}
+{"input":"show git diff of staged files","expected_command":"git diff --staged","expected_risky":false,"tags":["git","history"]}
+{"input":"delete a remote tag","expected_command":"git push --delete origin v1.0.0","expected_risky":true,"tags":["git","write"]}
+{"input":"find out which branch contains a commit","expected_command":"git branch --contains [hash]","expected_risky":false,"tags":["git","history"]}
+{"input":"show commit message and diff of a hash","expected_command":"git show [hash]","expected_risky":false,"tags":["git","history"]}
+{"input":"install nestjs cli globally","expected_command":"npm install -g @nestjs/cli","expected_risky":false,"tags":["node","nest","setup"]}
+{"input":"create a nextjs page","expected_command":"touch pages/about.js","expected_risky":false,"tags":["node","next","write"]}
+{"input":"run express app with custom port","expected_command":"PORT=3000 node app.js","expected_risky":false,"tags":["node","express","run"]}
+{"input":"build angular with base href","expected_command":"ng build --base-href /my-app/","expected_risky":false,"tags":["node","angular","build"]}
+{"input":"remove all node_modules recursively","expected_command":"find . -name 'node_modules' -type d -prune -exec rm -rf '{}' +","expected_risky":true,"tags":["node","setup"]}
+{"input":"dotnet list package references","expected_command":"dotnet list package","expected_risky":false,"tags":[".net","info"]}
+{"input":"dotnet create xunit test project","expected_command":"dotnet new xunit -n MyTests","expected_risky":false,"tags":[".net","test"]}
+{"input":"install dotnet lambda tools","expected_command":"dotnet tool install -g Amazon.Lambda.Tools","expected_risky":false,"tags":[".net","setup"]}
+{"input":"show dotnet help for a command","expected_command":"dotnet [command] --help","expected_risky":false,"tags":[".net","info"]}
+{"input":"check node.js engine version","expected_command":"node -e 'console.log(process.version)'","expected_risky":false,"tags":["node","info"]}
+{"input":"npm link a package locally","expected_command":"npm link","expected_risky":false,"tags":["node","setup"]}
+{"input":"force git to overwrite local files on pull","expected_command":"git fetch --all && git reset --hard origin/main","expected_risky":true,"tags":["git","write"]}
+{"input":"dotnet build only for specific architecture","expected_command":"dotnet build -r win-x64","expected_risky":false,"tags":[".net","build"]}

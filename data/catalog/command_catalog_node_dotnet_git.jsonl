@@ -1,0 +1,59 @@
+{"input":"run node project","command":"npm run start","risky":false,"tags":["node","run"]}
+{"input":"build node project","command":"npm run build","risky":false,"tags":["node","build"]}
+{"input":"test node project","command":"npm test","risky":false,"tags":["node","test"]}
+{"input":"install node dependencies","command":"npm install","risky":false,"tags":["node","install"]}
+{"input":"lint node project","command":"npm run lint","risky":false,"tags":["node","lint"]}
+{"input":"format node project","command":"npm run format","risky":false,"tags":["node","format"]}
+{"input":"run nextjs project","command":"npm run dev","risky":false,"tags":["nextjs","run"]}
+{"input":"create nextjs app","command":"npx create-next-app@latest my-app","risky":false,"tags":["nextjs","scaffold"]}
+{"input":"create react app","command":"npx create-react-app my-app","risky":false,"tags":["react","scaffold"]}
+{"input":"create vue app","command":"npm create vue@latest my-app","risky":false,"tags":["vue","scaffold"]}
+{"input":"create nest project","command":"npx @nestjs/cli new api","risky":false,"tags":["nestjs","scaffold"]}
+{"input":"run nest project","command":"npm run start:dev","risky":false,"tags":["nestjs","run"]}
+{"input":"create angular app","command":"npx @angular/cli new app","risky":false,"tags":["angular","scaffold"]}
+{"input":"run angular app","command":"ng serve","risky":false,"tags":["angular","run"]}
+{"input":"build angular app","command":"ng build --configuration production","risky":false,"tags":["angular","build"]}
+{"input":"run dotnet project","command":"dotnet run","risky":false,"tags":["dotnet","run"]}
+{"input":"build dotnet project","command":"dotnet build","risky":false,"tags":["dotnet","build"]}
+{"input":"test dotnet project","command":"dotnet test","risky":false,"tags":["dotnet","test"]}
+{"input":"restore dotnet packages","command":"dotnet restore","risky":false,"tags":["dotnet","install"]}
+{"input":"create dotnet webapi","command":"dotnet new webapi -n api","risky":false,"tags":["dotnet","scaffold"]}
+{"input":"create dotnet console","command":"dotnet new console -n app","risky":false,"tags":["dotnet","scaffold"]}
+{"input":"list dotnet sdk","command":"dotnet --list-sdks","risky":false,"tags":["dotnet","info"]}
+{"input":"dotnet ef add migration","command":"dotnet ef migrations add InitialCreate","risky":false,"tags":["dotnet","efcore"]}
+{"input":"dotnet ef update database","command":"dotnet ef database update","risky":true,"tags":["dotnet","efcore"]}
+{"input":"show git history","command":"git log --oneline --decorate --graph --all","risky":false,"tags":["git","history"]}
+{"input":"git status","command":"git status","risky":false,"tags":["git","status"]}
+{"input":"list git branches","command":"git branch -a","risky":false,"tags":["git","history"]}
+{"input":"show staged diff","command":"git diff --cached","risky":false,"tags":["git","history"]}
+{"input":"show unstaged diff","command":"git diff","risky":false,"tags":["git","history"]}
+{"input":"commit all changes","command":"git add -A && git commit -m 'update changes'","risky":false,"tags":["git","write"]}
+{"input":"push current branch","command":"git push","risky":false,"tags":["git","write"]}
+{"input":"pull with rebase","command":"git pull --rebase","risky":false,"tags":["git","write"]}
+{"input":"create git branch","command":"git checkout -b feature-branch","risky":false,"tags":["git","write"]}
+{"input":"switch git branch","command":"git checkout main","risky":false,"tags":["git","write"]}
+{"input":"delete local git branch","command":"git branch -d old-branch","risky":true,"tags":["git","write"]}
+{"input":"hard reset git branch","command":"git reset --hard origin/main","risky":true,"tags":["git","write"]}
+{"input":"git stash changes","command":"git stash","risky":false,"tags":["git","write"]}
+{"input":"git stash pop","command":"git stash pop","risky":false,"tags":["git","write"]}
+{"input":"list files","command":"ls -la","risky":false,"tags":["terminal","list"]}
+{"input":"show current directory","command":"pwd","risky":false,"tags":["terminal","navigation"]}
+{"input":"create file","command":"touch notes.txt","risky":false,"tags":["terminal","create"]}
+{"input":"create folder","command":"mkdir -p folder","risky":false,"tags":["terminal","create"]}
+{"input":"delete file","command":"rm -f notes.txt","risky":true,"tags":["terminal","delete"]}
+{"input":"delete folder","command":"rm -rf folder","risky":true,"tags":["terminal","delete"]}
+{"input":"find text in files","command":"rg 'TODO' .","risky":false,"tags":["terminal","search"]}
+{"input":"show top of file","command":"head -n 20 file.txt","risky":false,"tags":["terminal","read"]}
+{"input":"show end of file","command":"tail -n 20 file.txt","risky":false,"tags":["terminal","read"]}
+{"input":"show open ports","command":"lsof -i -P | grep LISTEN","risky":false,"tags":["terminal","network"]}
+{"input":"windows list files","command":"cmd /c dir","risky":false,"tags":["windows","cmd"]}
+{"input":"windows tree view","command":"cmd /c tree /f /a","risky":false,"tags":["windows","cmd"]}
+{"input":"windows make directory","command":"cmd /c mkdir tmp","risky":false,"tags":["windows","cmd"]}
+{"input":"windows delete file","command":"cmd /c del /q notes.txt","risky":true,"tags":["windows","cmd"]}
+{"input":"windows remove directory","command":"cmd /c rmdir /s /q tmp","risky":true,"tags":["windows","cmd"]}
+{"input":"windows task list","command":"cmd /c tasklist","risky":false,"tags":["windows","cmd"]}
+{"input":"windows kill process","command":"cmd /c taskkill /PID 1234 /F","risky":true,"tags":["windows","cmd"]}
+{"input":"windows grep style findstr","command":"cmd /c findstr /S /I /N TODO *.ts","risky":false,"tags":["windows","cmd"]}
+{"input":"mac copy to clipboard","command":"pbcopy < file.txt","risky":false,"tags":["mac","terminal"]}
+{"input":"mac paste from clipboard","command":"pbpaste","risky":false,"tags":["mac","terminal"]}
+{"input":"mac open finder","command":"open .","risky":false,"tags":["mac","terminal"]}

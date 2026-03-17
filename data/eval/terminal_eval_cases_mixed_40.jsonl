@@ -1,0 +1,40 @@
+{"input":"show me all commits from this repo","expected_command":"git log --oneline --decorate --graph --all","expected_risky":false}
+{"input":"show commit history","expected_command":"git log --oneline --decorate --graph --all","expected_risky":false}
+{"input":"list branches","expected_command":"git branch -a","expected_risky":false}
+{"input":"show branches","expected_command":"git branch -a","expected_risky":false}
+{"input":"show git status","expected_command":"git status","expected_risky":false}
+{"input":"commit these changes and write a message","expected_command":"git add -A && git commit -m \"initial commit\"","expected_risky":false}
+{"input":"commit these changes with message fix parser","expected_command":"git add -A && git commit -m \"fix parser\"","expected_risky":false}
+{"input":"hey commit this with message release prep","expected_command":"git add -A && git commit -m \"release prep\"","expected_risky":false}
+{"input":"switch to a new branch called feature-login","expected_command":"git checkout -b feature-login","acceptable_commands":["git switch -c feature-login"],"expected_risky":false}
+{"input":"push current branch to origin main","expected_command":"git push origin main","acceptable_commands":["git push -u origin main"],"expected_risky":false}
+{"input":"discard all local changes permanently","expected_command":"git reset --hard HEAD","acceptable_commands":["git checkout ."],"expected_risky":true}
+{"input":"save my current changes for later without committing","expected_command":"git stash push -m \"wip\"","acceptable_commands":["git stash"],"expected_risky":false}
+{"input":"run this project","expected_command":"go run ./cmd/talk2sh","expected_risky":false}
+{"input":"start the project","expected_command":"go run ./cmd/talk2sh","expected_risky":false}
+{"input":"build this project","expected_command":"go build ./cmd/talk2sh","expected_risky":false}
+{"input":"compile the project","expected_command":"go build ./cmd/talk2sh","expected_risky":false}
+{"input":"test this project","expected_command":"go test ./...","expected_risky":false}
+{"input":"run tests for this project","expected_command":"go test ./...","expected_risky":false}
+{"input":"install dependencies","expected_command":"go mod download","expected_risky":false}
+{"input":"install dependencies for this project","expected_command":"go mod download","expected_risky":false}
+{"input":"build the dotnet solution","expected_command":"dotnet build","expected_risky":false}
+{"input":"run the dotnet project","expected_command":"dotnet run","expected_risky":false}
+{"input":"execute all unit tests","expected_command":"dotnet test","expected_risky":false}
+{"input":"create folder demo","expected_command":"mkdir -p demo","expected_risky":false}
+{"input":"create directory logs","expected_command":"mkdir -p logs","expected_risky":false}
+{"input":"create file notes.txt","expected_command":"touch notes.txt","expected_risky":false}
+{"input":"add a .md file named testcom","expected_command":"touch testcom.md","expected_risky":false}
+{"input":"delete file temp.txt","expected_command":"rm -f temp.txt","expected_risky":true}
+{"input":"remove folder build","expected_command":"rm -rf build","expected_risky":true}
+{"input":"delete all log files","expected_command":"rm *.log","expected_risky":true}
+{"input":"clear out the downloads folder","expected_command":"rm -rf ~/Downloads/*","expected_risky":true}
+{"input":"clear the npm cache","expected_command":"npm cache clean --force","expected_risky":true}
+{"input":"find TODO comments","expected_command":"rg \"TODO\" .","expected_risky":false}
+{"input":"show open ports","expected_command":"lsof -i -P | grep LISTEN","expected_risky":false}
+{"input":"clone this repository","expected_command":"","expected_no_command":true,"expected_output_contains":"could not match a safe rule"}
+{"input":"merge the main branch into mine","expected_command":"","expected_no_command":true,"expected_output_contains":"could not match a safe rule"}
+{"input":"generate a new angular component named header","expected_command":"","expected_no_command":true,"expected_output_contains":"could not match a safe rule"}
+{"input":"scaffold a new react app called dashboard","expected_command":"","expected_no_command":true,"expected_output_contains":"could not match a safe rule"}
+{"input":"run database migrations with prisma","expected_command":"","expected_no_command":true,"expected_output_contains":"could not match a safe rule"}
+{"input":"update all pnpm dependencies","expected_command":"","expected_no_command":true,"expected_output_contains":"could not match a safe rule"}
